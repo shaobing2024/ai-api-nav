@@ -1,11 +1,11 @@
-# 待人工复核（2026-11-28 自动复查）
+# 待人工复核（2026-11-29 自动复查）
 
 ## 已自动上架
 
-- **entrim-serverless-llm-api-10-usd-free-credits**：Entrim 欧盟托管推理 API 新用户 10 美元免费额度（GLM / DeepSeek / Qwen / Gemm（来源：https://entrim.ai/pricing）
-- **lightning-ai-model-apis-40m-free-tokens**：Lightning AI Model APIs 新用户最多 4000 万免费 Tokens（可调 DeepSeek / （来源：https://lightning.ai/）
-- **morph-free-plan-200-requests-monthly**：Morph 免费档（Fast Apply / WarpGrep / Compact 等编程 Agent 专用 API，每（来源：https://www.morphllm.com/pricing）
-- **together-ai-ternary-bonsai-27b-free**：Together AI 免费模型 Ternary Bonsai 27B（输入输出价格均标 Free）（来源：https://www.together.ai/）
+- **tencentcloud-intl-tokenhub-new-user-free-trial**：腾讯云国际站 TokenHub 新用户免费试用（DeepSeek / GLM / Kimi / MiniMax / 混元（来源：https://www.tencentcloud.com/act/pro/tokenhub）
+- **zhipu-autoclaw-2-2-0-upgrade-5000-credits**：智谱 AutoClaw 客户端升级 2.2.0 领 5000 积分，约合 5000 万 Tokens（来源：https://autoclaw.zhipuai.cn/）
+- **teleai-xing4-1-preview-1b-tokens-free**：天翼 AI 开放平台免费领星辰 Xing4.1-Preview API 10 亿 Tokens 资源包（来源：https://www.teleai.com.cn/）
+- **almond-esim-japan-1gb-free-new-user**：Almond eSIM 应用新注册免费领日本 1GB 流量，免绑卡（来源：https://almondsim.gwifi1.com/en/page/app.html）
 
 ## 模式未命中（数据未改动）
 
@@ -13,9 +13,9 @@
 
 ## 即将到期
 
-- **conatus**：2 天后到期（2026-11-30）
-- **aliyun-rds-contextdb-newuser-834-yuan**：2 天后到期（2026-11-30）
-- **polyai-100-usd-credits-registration-before-dec-1**：3 天后到期（2026-12-01）
+- **conatus**：1 天后到期（2026-11-30）
+- **aliyun-rds-contextdb-newuser-834-yuan**：1 天后到期（2026-11-30）
+- **polyai-100-usd-credits-registration-before-dec-1**：2 天后到期（2026-12-01）
 
 ## 来源站读取说明
 
