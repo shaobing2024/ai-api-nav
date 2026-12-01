@@ -1,80 +1,12 @@
 {
   "deals": [
     {
-      "slug": "conatus",
-      "article_class": "card",
-      "cat": "大模型 API",
-      "scope": "soon",
-      "expiry": "2026-11-30T23:59:59+08:00",
-      "verified": "2026-11-30",
-      "search": "七牛云 conatus qiniu 限时免费模型 实名 每日 1亿 token 程序员节 大模型 api 融合模型 qiniu/conatus-free 工具调用 深度思考 图像理解",
-      "icon_color": "#e8722a",
-      "icon_char": "七",
-      "title": "七牛云 Conatus 限时免费模型（实名用户每日 1 亿 Token，至 11 月 30 日）",
-      "vendor": "七牛云 · 大模型 API",
-      "badges": [
-        {
-          "cls": "badge-amber",
-          "text": "2026-11-30 到期"
-        }
-      ],
-      "quota": "每天 1 亿 Token 免费",
-      "intro": "1024 程序员节限时匿名融合模型（多个顶级模型组成，构成未公布），模型 ID qiniu/conatus-free，1M 上下文、128K 最大输出，支持工具调用、深度思考、图像理解、结构化输出，兼容 Completions 与 Messages 协议。",
-      "pills": [
-        "大模型 API",
-        "真实免费",
-        "国内直连"
-      ],
-      "gate_html": "<b>门槛：</b>登录七牛云并完成实名认证，控制台创建 API Key 后调用",
-      "detail_intro": "1024 程序员节限时匿名融合模型（多个顶级模型组成，构成未公布），模型 ID <span style=\"font-family:var(--mono)\">qiniu/conatus-free</span>，1M 上下文、128K 最大输出，支持工具调用、深度思考、图像理解、结构化输出，兼容 Completions 与 Messages 协议。",
-      "detail_quota_html": "<span class=\"d-label\">免费额度</span>已实名认证用户<b>每日 1 亿 Token</b>，每日 00:00（北京时间）重置、不结转，同一账号所有 API Key 共享，按输入+输出计量、缓存输入计入。另注：单笔大于 100 元且到账的充值可升至每日 10 亿——那是付费升档，与免费档分开看。",
-      "fields": [
-        {
-          "dt": "领取条件",
-          "dd_html": "登录七牛云并完成实名认证，控制台创建 API Key 后调用；未登录 / 未认证不发放。",
-          "dd_class": null
-        },
-        {
-          "dt": "适用地区",
-          "dd_html": "国内直连",
-          "dd_class": null
-        },
-        {
-          "dt": "成本",
-          "dd_html": "¥0（额度内）。额度用完直接拒绝请求，不扣余额 / 资源包 / 积分，不自动切换收费模型，本期不提供按量付费。",
-          "dd_class": null
-        },
-        {
-          "dt": "风险",
-          "dd_html": "2026-11-30 23:59 活动结束即停止调用，不要把生产流量压在上面；融合模型构成未公布，效果以实测为准。",
-          "dd_class": "risk"
-        },
-        {
-          "dt": "到期时间",
-          "dd_html": "2026-11-30 23:59（北京时间）",
-          "dd_class": "expiry"
-        },
-        {
-          "dt": "来源",
-          "dd_html": "<a href=\"https://lanmao.ai/zh/o/qiniu-conatus-free-daily-100m-tokens/\" target=\"_blank\" rel=\"noopener\">懒猫 AI 详情页</a> · <a href=\"https://jidan.si/free/142-qiniu-conatus-free-model-100m-tokens-daily\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
-          "dd_class": null
-        },
-        {
-          "dt": "官方入口",
-          "dd_html": "<a href=\"https://www.qiniu.com/ai/free-models/conatus-2026\" target=\"_blank\" rel=\"noopener\">qiniu.com/ai/free-models/conatus-2026</a>",
-          "dd_class": null
-        }
-      ],
-      "foot_exp_html": "⏳ 2026-11-30 截止 · <span id=\"cd-days\">倒计时计算中…</span>",
-      "go_url": "https://www.qiniu.com/ai/free-models/conatus-2026"
-    },
-    {
       "slug": "crouton",
       "article_class": "card ended",
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "openrouter crouton alpha 免费 隐身模型 stealth 大模型 api 编码 agent 多模态 muse ember meta 欧洲",
       "icon_color": "#7c5cd6",
       "icon_char": "O",
@@ -146,7 +78,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "硅基流动 siliconflow 开源模型 免费 api qwen glm yi 新用户 14元 大模型 api 聚合",
       "icon_color": "#4a6fd4",
       "icon_char": "硅",
@@ -214,7 +146,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "智谱 bigmodel glm-4.7-flash flash 免费 2000万 tokens 大模型 api 开放平台",
       "icon_color": "#3850c8",
       "icon_char": "智",
@@ -277,7 +209,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "腾讯云 tokenhub 新人体验包 deepseek glm kimi minimax qwen 混元 每模型 100万 tokens 大模型 api",
       "icon_color": "#2e9be6",
       "icon_char": "腾",
@@ -340,7 +272,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-28T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "inception mercury 扩散语言模型 1亿 100m 免费 tokens api 高速生成",
       "icon_color": "#5b8def",
       "icon_char": "I",
@@ -403,7 +335,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "openrouter free 免费模型 限速 50次 1000次 大模型 api",
       "icon_color": "#8a63d2",
       "icon_char": "O",
@@ -466,7 +398,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "mistral free mode 免费层 experiment api 额度未核实 大模型",
       "icon_color": "#e8590c",
       "icon_char": "M",
@@ -534,7 +466,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "通义听悟 阿里云 音视频 转写 实时记录 90天 免费试用 ai 应用",
       "icon_color": "#f08c00",
       "icon_char": "听",
@@ -660,7 +592,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "cloudflare workers ai neurons 10000 每天 免费 推理 云服务 边缘",
       "icon_color": "#e8821e",
       "icon_char": "C",
@@ -723,7 +655,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "azure for students 微软 学生 100美元 额度 免信用卡 云服务 microsoft",
       "icon_color": "#2b7cd3",
       "icon_char": "A",
@@ -786,7 +718,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "upstash box 沙箱 agent 免费层 并发 cpu 云服务",
       "icon_color": "#0ca678",
       "icon_char": "U",
@@ -849,7 +781,7 @@
       "cat": "开发工具",
       "scope": "new",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "zcode 智谱 bigmodel glm-5.3 glm 编程客户端 开发工具 新用户 5天 免费体验 agent 代码 z.ai",
       "icon_color": "#c2255c",
       "icon_char": "智",
@@ -917,7 +849,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "github copilot free 代码补全 2000次 对话 agent 开发工具 vscode",
       "icon_color": "#6741d9",
       "icon_char": "G",
@@ -985,7 +917,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "gemini cli google 终端 编程 agent 1000次 每天 免费 开发工具",
       "icon_color": "#1c7ed6",
       "icon_char": "G",
@@ -1048,7 +980,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "kaggle gpu 免费 每周 30小时 t4 tpu 笔记本 训练 算力",
       "icon_color": "#2f9e44",
       "icon_char": "K",
@@ -1116,7 +1048,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "百度 飞桨 aistudio paddlepaddle gpu v100 每日 算力卡 免费算力",
       "icon_color": "#e03131",
       "icon_char": "百",
@@ -1179,7 +1111,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "search": "daytona 沙箱 sandbox 200美元 算力额度 agent 云端 免费算力",
       "icon_color": "#e64980",
       "icon_char": "D",
@@ -1242,7 +1174,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "Simular box 免费领 5,000 积分，给 Agent 一台云电脑 Simular 免费算力 免费 额度 赛博鸡蛋",
       "icon_color": "#0e7490",
@@ -1322,7 +1254,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "2027-01-24T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "Meshy Z-Axis 大赛免费领 1000 积分，相当于 Pro 一个月生成量 Meshy AI 应用试用 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -1407,7 +1339,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "阿里云 PAI-DLC 新用户免费试用（分布式训练 100 计算时，3 个月，A10 / V100 GPU） 阿里云 免费算力 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -1478,97 +1410,12 @@
       }
     },
     {
-      "slug": "aliyun-rds-contextdb-newuser-834-yuan",
-      "article_class": "card",
-      "cat": "云服务",
-      "scope": "",
-      "expiry": "2026-11-30T23:59:59+08:00",
-      "verified": "2026-11-30",
-      "added": "2026-11-18",
-      "search": "阿里云 RDS ContextDB 新用户福利（面向 Agent 的上下文数据库：799 Credits 包加 35 元存储代金券，价值 834 元） 阿里云 云服务 免费 额度 懒猫 AI",
-      "icon_color": "#087f5b",
-      "icon_char": "阿",
-      "title": "阿里云 RDS ContextDB 新用户福利（面向 Agent 的上下文数据库：799 Credits 包加 35 元",
-      "vendor": "阿里云 · 云服务",
-      "badges": [
-        {
-          "cls": "badge-amber",
-          "text": "2026-11-30 到期"
-        }
-      ],
-      "quota": "官方活动页：ContextDB 新用户可领价值 834 元免费权益",
-      "intro": "官方活动页：ContextDB 新用户可领价值 834 元免费权益，含 1 个月有效的 799 Credits 包（0 元购买）和 35 元存储空间代金券，每人限领 1 次，领取后 30 天有效，活动至 2026-11-30",
-      "pills": [
-        "云服务",
-        "真实免费",
-        "国内直连"
-      ],
-      "gate_html": "<b>门槛：</b>国内手机号 / 实名认证",
-      "detail_intro": "官方活动页：ContextDB 新用户可领价值 834 元免费权益，含 1 个月有效的 799 Credits 包（0 元购买）和 35 元存储空间代金券，每人限领 1 次，领取后 30 天有效，活动至 2026-11-30",
-      "detail_quota_html": "<span class=\"d-label\">免费额度</span>官方活动页：ContextDB 新用户可领价值 834 元免费权益，含 1 个月有效的 799 Credits 包（0 元购买）和 35 元存储空间代金券，每人限领 1 次，领取后…（来源：懒猫 AI，未逐条官方核实）",
-      "fields": [
-        {
-          "dt": "领取条件",
-          "dd_html": "国内手机号 / 实名认证",
-          "dd_class": null
-        },
-        {
-          "dt": "适用地区",
-          "dd_html": "国内直连",
-          "dd_class": null
-        },
-        {
-          "dt": "成本",
-          "dd_html": "¥0（免费额度内，来源站口径）",
-          "dd_class": null
-        },
-        {
-          "dt": "风险",
-          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。到期后可能自动转付费，账户有余额的留意扣费。",
-          "dd_class": "risk"
-        },
-        {
-          "dt": "到期时间",
-          "dd_html": "2026-11-30（北京时间）",
-          "dd_class": "expiry"
-        },
-        {
-          "dt": "来源",
-          "dd_html": "<a href=\"https://lanmao.ai/zh/o/aliyun-rds-contextdb-newuser-834-yuan/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
-          "dd_class": null
-        },
-        {
-          "dt": "官方入口",
-          "dd_html": "<a href=\"https://www.aliyun.com/activity/database/contextdb\" target=\"_blank\" rel=\"noopener\">www.aliyun.com</a>",
-          "dd_class": null
-        }
-      ],
-      "foot_exp_html": "⏳ 2026-11-30 截止",
-      "go_url": "https://www.aliyun.com/activity/database/contextdb",
-      "check": {
-        "check_urls": [
-          "https://lanmao.ai/zh/o/aliyun-rds-contextdb-newuser-834-yuan/",
-          "https://www.aliyun.com/activity/database/contextdb"
-        ],
-        "groups": [
-          [
-            "阿里云"
-          ],
-          [
-            "834 元",
-            "834元"
-          ]
-        ],
-        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
-      }
-    },
-    {
       "slug": "ctyun-research-assistant-free-7day-gpu-devbox",
       "article_class": "card",
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "天翼云科研助手免费体验（7 天 GPU 开发机：10 核 CPU、20GB 内存、1 块 GPU） 天翼云科研助手免费体验 免费算力 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -1642,93 +1489,12 @@
       }
     },
     {
-      "slug": "polyai-100-usd-credits-registration-before-dec-1",
-      "article_class": "card",
-      "cat": "大模型 API",
-      "scope": "",
-      "expiry": "2026-12-01T23:59:59+08:00",
-      "verified": "2026-11-30",
-      "added": "2026-11-18",
-      "search": "PolyAI 新账号 $100 额度，Dialog-RSN-1 免费调，截止延至 12 月 1 日 PolyAI 大模型 API 免费 额度 赛博鸡蛋",
-      "icon_color": "#0e7490",
-      "icon_char": "P",
-      "title": "PolyAI 新账号 $100 额度，Dialog-RSN-1 免费调，截止延至 12 月 1 日",
-      "vendor": "PolyAI · 大模型 API",
-      "badges": [
-        {
-          "cls": "badge-amber",
-          "text": "2026-12-01 到期"
-        }
-      ],
-      "quota": "新账号送 $100 免费额度",
-      "intro": "PolyAI 新账号 $100 免费额度注册截止日从 11 月 19 日延到 12 月 1 日，注册后生成 API Key 就能调 Dialog-RSN-1 语音模型，做语音助手、电话客服不用先花钱。",
-      "pills": [
-        "大模型 API",
-        "真实免费",
-        "全球"
-      ],
-      "gate_html": "<b>门槛：</b>开放 API 无需预充值",
-      "detail_intro": "PolyAI 新账号 $100 免费额度注册截止日从 11 月 19 日延到 12 月 1 日，注册后生成 API Key 就能调 Dialog-RSN-1 语音模型，做语音助手、电话客服不用先花钱。",
-      "detail_quota_html": "<span class=\"d-label\">免费额度</span>新账号送 $100 免费额度，注册截止 2026 年 12 月 1 日，可调用 Dialog-RSN-1 语音模型（来源：赛博鸡蛋，未逐条官方核实）",
-      "fields": [
-        {
-          "dt": "领取条件",
-          "dd_html": "开放 API 无需预充值",
-          "dd_class": null
-        },
-        {
-          "dt": "适用地区",
-          "dd_html": "全球",
-          "dd_class": null
-        },
-        {
-          "dt": "成本",
-          "dd_html": "¥0（免费额度内，来源站口径）",
-          "dd_class": null
-        },
-        {
-          "dt": "风险",
-          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。到期后可能自动转付费，账户有余额的留意扣费。",
-          "dd_class": "risk"
-        },
-        {
-          "dt": "到期时间",
-          "dd_html": "2026-12-01（北京时间）",
-          "dd_class": "expiry"
-        },
-        {
-          "dt": "来源",
-          "dd_html": "<a href=\"https://jidan.si/free/356-polyai-100-usd-credits-registration-before-dec-1\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
-          "dd_class": null
-        },
-        {
-          "dt": "官方入口",
-          "dd_html": "<a href=\"https://poly.ai/pricing\" target=\"_blank\" rel=\"noopener\">poly.ai</a>",
-          "dd_class": null
-        }
-      ],
-      "foot_exp_html": "⏳ 2026-12-01 截止",
-      "go_url": "https://poly.ai/pricing",
-      "check": {
-        "check_urls": [
-          "https://jidan.si/free/356-polyai-100-usd-credits-registration-before-dec-1",
-          "https://poly.ai/pricing"
-        ],
-        "groups": [
-          [
-            "PolyAI"
-          ]
-        ],
-        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
-      }
-    },
-    {
       "slug": "aliyun-pai-eas-free-trial-500-yuan",
       "article_class": "card",
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "阿里云 PAI-EAS 新用户免费试用（模型在线服务 500 元 GPU 抵扣金，1 个月） 阿里云 免费算力 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -1808,7 +1574,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "Isaacus 法律 AI 新用户送 100 美元 API 额度：Kanon 2 模型免费试用两个月 Isaacus 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#0e7490",
@@ -1884,7 +1650,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "AxForge 欧洲推理 API（每 30 天 3M 免费 token，Qwen3.8 / GLM-5.3-Flash / MiMo） AxForge 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -1960,7 +1726,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "Databricks 免费试用（最高 400 美元用量，14 天，含 Foundation Model Serving 模型服务） Databricks 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -2036,7 +1802,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "Sail Research 推理 API（每月 5 美元免费额度，Kimi K3.1 / GLM-5.3 / DeepSeek V4） Sail 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0b7285",
@@ -2112,7 +1878,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-18T23:59:59-08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-19",
       "search": "OpenGame 游戏开发赛报名送 ElevenLabs Creator 一个月 OpenGame 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#1971c2",
@@ -2196,7 +1962,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "Qoder CN 限时福利（Qwen3.8-Flash 调用不扣 Credits + 每日主动领取 100 通用 Credits） Qoder 开发工具 免费 额度 懒猫 AI",
       "icon_color": "#5f3dc4",
@@ -2272,7 +2038,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "AMD Radeon Token Factory（中国开发者门户每日免费额度） AMD 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -2351,7 +2117,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "蚂蚁百灵 Ling API 开放平台每日免费额度 蚂蚁百灵 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0b7285",
@@ -2431,7 +2197,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-18",
       "search": "SCNet 超算互联网 MaaS 新客量包（注册领 1,000 万 Tokens） SCNet 大模型 API 免费 额度 AIHot",
       "icon_color": "#1864ab",
@@ -2516,7 +2282,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Blink 免费档（AI 全栈应用构建 Agent，每日 5 个 credits，每月最多 30） Blink 云服务 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -2592,7 +2358,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Kiro 学生计划（认证大学生每月 1000 credits，免费一年） Kiro 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -2672,7 +2438,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Lumen5 免费档（AI 文章转视频，每月 5 条） Lumen5 AI 应用试用 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -2748,7 +2514,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Macaly 免费档（AI 建站 Agent，每月 100 万 credits） Macaly 云服务 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -2828,7 +2594,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Pitch 免费档（AI 演示文稿，演示文稿不限量，含 500 个 AI credits） Pitch 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -2904,7 +2670,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Sembly 免费档（AI 会议记录与转写，含 5 小时会议） Sembly AI 应用试用 免费 额度 懒猫 AI",
       "icon_color": "#5f3dc4",
@@ -2980,7 +2746,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "商汤小浣熊免费版（AI 工作助手，每日 300 积分） 商汤小浣熊免费版 AI 应用试用 免费 额度 懒猫 AI",
       "icon_color": "#0b7285",
@@ -3060,7 +2826,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-20",
       "search": "Unreal Speech 免费档（文本转语音 API，每月 25 万字符） Unreal 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0e7490",
@@ -3136,7 +2902,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-21",
       "search": "Readdy 免费档（AI 网页设计与建站，每月 250 credits） Readdy 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0e7490",
@@ -3216,7 +2982,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-21",
       "search": "StackAI 免费档（拖拽式 AI Agent 工作流，每月 500 次运行） StackAI 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -3296,7 +3062,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-21",
       "search": "Tavily 学生计划（认证学生免费 4 个月 Project 档，每月 4000 API credits） Tavily 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0b7285",
@@ -3372,7 +3138,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-21",
       "search": "Ultravox 语音 Agent 平台（前 30 分钟通话免费，试听场不限量） Ultravox 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -3448,7 +3214,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "Chroma Cloud 向量数据库（Starter 档送 5 美元额度） Chroma 云服务 免费 额度 懒猫 AI",
       "icon_color": "#b45309",
@@ -3524,7 +3290,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "Datalab 文档解析与 OCR API（注册送 10 美元，绑卡再送 10 美元） Datalab 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -3600,7 +3366,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "Netlify 免费档（Agent Runners 与 AI Gateway，每月 300 credits） Netlify 开发工具 免费 额度 懒猫 AI",
       "icon_color": "#5f3dc4",
@@ -3680,7 +3446,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "OCR.space 免费 OCR API（每月 25000 次请求） OCR.space 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -3760,7 +3526,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "Reducto 文档解析与抽取 API（Standard 档含 150 美元免费用量） Reducto 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -3836,7 +3602,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "Parallel 免费注册送 20 美元额度：AI 搜索引擎，不用绑卡 Parallel 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#5f3dc4",
@@ -3912,7 +3678,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-22",
       "search": "LiberClaw 免费部署 AI 智能体：24 小时在线，免绑卡，不用 API Key LiberClaw 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -3988,7 +3754,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-23",
       "search": "阿里云无影 AgentBay（新用户 100 积分体验券） 阿里云无影 免费算力 免费 额度 懒猫 AI",
       "icon_color": "#5f3dc4",
@@ -4068,7 +3834,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-23",
       "search": "Hyperbolic 推理平台（手机验证送 1 美元额度） Hyperbolic 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0e7490",
@@ -4144,7 +3910,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-23",
       "search": "QwenNote 标准会员（永久免费，每月 300 分钟转写） QwenNote AI 应用试用 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -4224,7 +3990,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-23",
       "search": "千问办公 QwenWork 个人免费版（注册送 300 积分，每月 100 积分） 千问办公 云服务 免费 额度 懒猫 AI",
       "icon_color": "#0b7285",
@@ -4304,7 +4070,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-23",
       "search": "Upstash Box 免费版：每月 5 小时活跃 CPU，10 个并发云端 Agent 沙箱 Upstash 开发工具 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -4380,7 +4146,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-24",
       "search": "阿里云向量检索服务 DashVector 免费试用 Cluster（1 个月有效，最多 2 个 Collection，到期可再申请） 阿里云向量检索服务 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -4456,7 +4222,7 @@
       "cat": "免费算力",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-24",
       "search": "阿里云函数计算 FC 新用户 CU 试用额度（首次开通后连续 3 个月，每月 15 万 CU，GPU 用量可折算） 阿里云函数计算 免费算力 免费 额度 懒猫 AI",
       "icon_color": "#5f3dc4",
@@ -4536,7 +4302,7 @@
       "cat": "云服务",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-24",
       "search": "百度智能云向量数据库 VectorDB 免费版实例（单节点，每个用户 1 个，有效期 1 个月） 百度智能云向量数据库 云服务 免费 额度 懒猫 AI",
       "icon_color": "#b45309",
@@ -4612,7 +4378,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-24",
       "search": "火山引擎 Viking 知识库免费体验版（30 天，500 篇文档、每天 300 次检索、100 万 token 模型调用） 火山引擎 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#0e7490",
@@ -4692,7 +4458,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-24",
       "search": "Fly.io 新推免费套餐：每月 5 美元额度可跑 3 台小应用 Fly.io 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#b45309",
@@ -4768,7 +4534,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-25",
       "search": "Infomaniak AI Tools（瑞士，开通即送 100 万免费 credits，可用 Kimi K2.6 等开源模型） Infomaniak 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -4844,7 +4610,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-25",
       "search": "Liquid AI API 控制台（新组织送 2 美元额度，LFM 系列模型） Liquid 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -4920,7 +4686,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2027-01-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-25",
       "search": "Kiro 付费订阅用户送 10K credits，相当于 200 美元额度 Kiro 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#0b7285",
@@ -5001,7 +4767,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-25",
       "search": "ChatGPT Business 现有团队：免费额度重置卡，极速模式免费至 12 月 31 日 ChatGPT 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -5081,7 +4847,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Builder.io 免费档（AI 可视化开发 Agent，每日 15、每月 60 个 Agent credits） Builder.io 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#b45309",
@@ -5157,7 +4923,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Dust 免费席位（企业 AI Agent 平台，一次性 500 credits，可用 Claude / GPT / Gemini / DeepSeek 等 20 多个模型） Dust 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -5237,7 +5003,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Figma 免费 Starter 计划（含 Figma Make，每月 500 个 AI credits，每日上限 150） Figma 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -5313,7 +5079,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Firecrawl 网页抓取 API 免费版：每月 1,000 credits 免绑卡 Firecrawl 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -5393,7 +5159,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2027-01-05T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Zapier MCP 工具调用限时免费：免费版每天 250 次不消耗 Tasks Zapier 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#0e7490",
@@ -5478,7 +5244,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Pinecone 嵌入 API 年底翻倍：免费版每模型每月 1000 万 tokens Pinecone 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#5f3dc4",
@@ -5563,7 +5329,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "Cloudflare Workers 免费版可发邮件：给验证地址发告警不计额度 Cloudflare 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#a61e4d",
@@ -5639,7 +5405,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-26",
       "search": "ChatGPT/Codex 订阅免费重置卡：Go、Plus、Pro、Business 各一张 ChatGPT/Code 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#5f3dc4",
@@ -5715,7 +5481,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "IBM Watson 自然语言理解 NLU Lite 套餐（每月 30000 NLU 单位免费，含 1 个自定义模型） IBM 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -5791,7 +5557,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "IBM Watson 语音识别 Lite 套餐（每月 500 分钟免费） IBM 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -5867,7 +5633,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "IBM Watson 语音合成 Lite 套餐（每月 10000 字符免费） IBM 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#a61e4d",
@@ -5943,7 +5709,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "Stable Audio 免费档（每月 50 credits，约 12 次完整混音生成，含商用授权） Stable 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -6023,7 +5789,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "PrivJet 免费 eSIM 应用：74 国旅行 1GB 流量，免绑卡 PrivJet 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -6102,7 +5868,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2027-11-30T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "Visa 卡免费 eSIM 应用：最高 4GB 全球流量加通讯软件无限免流 Visa 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -6186,7 +5952,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-20T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-27",
       "search": "Qoder 应用科研支持计划：研究生与科研人员免费领 20000 积分 Qoder 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#087f5b",
@@ -6271,7 +6037,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-28",
       "search": "Entrim 欧盟托管推理 API 新用户 10 美元免费额度（GLM / DeepSeek / Qwen / Gemma 等开源模型） Entrim 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -6347,7 +6113,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-28",
       "search": "Lightning AI Model APIs 新用户最多 4000 万免费 Tokens（可调 DeepSeek / GLM / GPT / Claude 等托管模型） Lightning 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#5f3dc4",
@@ -6427,7 +6193,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-28",
       "search": "Morph 免费档（Fast Apply / WarpGrep / Compact 等编程 Agent 专用 API，每月 200 次请求） Morph 开发工具 免费 额度 懒猫 AI",
       "icon_color": "#b45309",
@@ -6507,7 +6273,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-28",
       "search": "Together AI 免费模型 Ternary Bonsai 27B（输入输出价格均标 Free） Together 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#1864ab",
@@ -6583,7 +6349,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-29",
       "search": "腾讯云国际站 TokenHub 新用户免费试用（DeepSeek / GLM / Kimi / MiniMax / 混元 Hy4 每个模型 100 万 Tokens，90 天） 腾讯云国际站 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#087f5b",
@@ -6664,7 +6430,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-29",
       "search": "智谱 AutoClaw 客户端升级 2.2.0 领 5000 积分，约合 5000 万 Tokens 智谱 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#a61e4d",
@@ -6744,7 +6510,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-15T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-29",
       "search": "天翼 AI 开放平台免费领星辰 Xing4.1-Preview API 10 亿 Tokens 资源包 天翼 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#0b7285",
@@ -6829,7 +6595,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-29",
       "search": "Almond eSIM 应用新注册免费领日本 1GB 流量，免绑卡 Almond 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -6908,7 +6674,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "Meshy 3D 免费档（每月 100 积分，最多 10 个资产，无需绑卡，可署名商用） Meshy AI 应用试用 免费 额度 懒猫 AI",
       "icon_color": "#b45309",
@@ -6988,7 +6754,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "MOSS 开放平台 MOSS-VL 视觉理解模型限时免费（0 积分，另每日登录送 50 积分） MOSS 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -7068,7 +6834,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "OpenCSG 传神新用户 30 元 Token 券（实名认证后发放，可调 DeepSeek / Qwen / Kimi 等托管模型） OpenCSG 大模型 API 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -7148,7 +6914,7 @@
       "cat": "AI 应用试用",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "Tripo 3D 免费档（每月 200 credits，约 13 个模型，公开模型仅限非商用） Tripo AI 应用试用 免费 额度 懒猫 AI",
       "icon_color": "#6d28d9",
@@ -7228,7 +6994,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-31T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "华为云码道 CodeArts 客户端注册送 300 积分，学生认证送 4000 积分 华为云码道 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#0e7490",
@@ -7313,7 +7079,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "2026-12-13T23:59:59+08:00",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "豆包工作入职礼免费领 1000 额度：口令领取，邀好友得瑞幸咖啡券 豆包工作入职礼免费领 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#6d28d9",
@@ -7394,7 +7160,7 @@
       "cat": "开发工具",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "CCode 终端编程助手免费版每月送 10 美元额度，可用 GLM 5.4 与 Kimi K3.1 Pro CCode 开发工具 免费 额度 赛博鸡蛋",
       "icon_color": "#0e7490",
@@ -7470,7 +7236,7 @@
       "cat": "大模型 API",
       "scope": "",
       "expiry": "",
-      "verified": "2026-11-30",
+      "verified": "2026-12-02",
       "added": "2026-11-30",
       "search": "ChatGPT Business 装插件送工作区额度：QuickStart 每人 50 美元，最高 250 美元 ChatGPT 大模型 API 免费 额度 赛博鸡蛋",
       "icon_color": "#0e7490",
@@ -7535,6 +7301,715 @@
         "groups": [
           [
             "ChatGPT"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "xfyun-invoice-recognition-2000-free-pack",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "讯飞开放平台通用票证识别免费包（2000 次，有效期 1 年） 讯飞开放平台通用票证识别 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#087f5b",
+      "icon_char": "讯",
+      "title": "讯飞开放平台通用票证识别免费包（2000 次，有效期 1 年）",
+      "vendor": "讯飞开放平台通用票证识别 · 大模型 API",
+      "badges": [],
+      "quota": "讯飞开放平台通用票证识别产品页「免费包」：个人开发者和企业开发者免费使用",
+      "intro": "讯飞开放平台通用票证识别产品页「免费包」：个人开发者和企业开发者免费使用，调用量 2000 次，有效期 1 年，单价标「免费」",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "国内直连"
+      ],
+      "gate_html": "<b>门槛：</b>国内手机号",
+      "detail_intro": "讯飞开放平台通用票证识别产品页「免费包」：个人开发者和企业开发者免费使用，调用量 2000 次，有效期 1 年，单价标「免费」",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>讯飞开放平台通用票证识别产品页「免费包」：个人开发者和企业开发者免费使用，调用量 2000 次，有效期 1 年，单价标「免费」（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "国内手机号",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "国内直连",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/xfyun-invoice-recognition-2000-free-pack/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://www.xfyun.cn/services/Invoice_recognition\" target=\"_blank\" rel=\"noopener\">www.xfyun.cn</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://www.xfyun.cn/services/Invoice_recognition",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/xfyun-invoice-recognition-2000-free-pack/",
+          "https://www.xfyun.cn/services/Invoice_recognition"
+        ],
+        "groups": [
+          [
+            "讯飞开放平台通用票证识别"
+          ],
+          [
+            "2000 次",
+            "2000次"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "xfyun-ise-newuser-free-pack",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "讯飞开放平台语音评测新用户免费礼包（个人认证 1 万次 / 企业认证 10 万次，90 天有效） 讯飞开放平台语音评测新用 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#5f3dc4",
+      "icon_char": "讯",
+      "title": "讯飞开放平台语音评测新用户免费礼包（个人认证 1 万次 / 企业认证 10 万次，90 天有效）",
+      "vendor": "讯飞开放平台语音评测新用 · 大模型 API",
+      "badges": [],
+      "quota": "个人认证 1 万次、企业认证 10 万次",
+      "intro": "讯飞开放平台语音评测产品页「新用户免费礼包」：完成实名认证后免费领取，个人认证 1 万次、企业认证 10 万次，有效期 90 天，单价标「0 元试用」",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "国内直连"
+      ],
+      "gate_html": "<b>门槛：</b>国内手机号 / 实名认证",
+      "detail_intro": "讯飞开放平台语音评测产品页「新用户免费礼包」：完成实名认证后免费领取，个人认证 1 万次、企业认证 10 万次，有效期 90 天，单价标「0 元试用」",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>讯飞开放平台语音评测产品页「新用户免费礼包」：完成实名认证后免费领取，个人认证 1 万次、企业认证 10 万次，有效期 90 天，单价标「0 元试用」（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "国内手机号 / 实名认证",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "国内直连",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/xfyun-ise-newuser-free-pack/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://www.xfyun.cn/services/ise\" target=\"_blank\" rel=\"noopener\">www.xfyun.cn</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://www.xfyun.cn/services/ise",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/xfyun-ise-newuser-free-pack/",
+          "https://www.xfyun.cn/services/ise"
+        ],
+        "groups": [
+          [
+            "讯飞开放平台语音评测新用"
+          ],
+          [
+            "1 万次",
+            "1万次"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "xfyun-ocr-model-document-free-pack",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "讯飞开放平台通用文档识别 OCR 大模型免费包（个人认证 2000 次 / 企业认证 1 万次，限时翻倍，1 年有效） 讯飞开放平台通用文档识别 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#0b7285",
+      "icon_char": "讯",
+      "title": "讯飞开放平台通用文档识别 OCR 大模型免费包（个人认证 2000 次 / 企业认证 1 万次，限时翻倍，1 年有效）",
+      "vendor": "讯飞开放平台通用文档识别 · 大模型 API",
+      "badges": [],
+      "quota": "讯飞开放平台通用文档识别（OCR 大模型）产品页：个人认证开发者免费试用 2000 次（限时",
+      "intro": "讯飞开放平台通用文档识别（OCR 大模型）产品页：个人认证开发者免费试用 2000 次（限时翻倍，原 1000 次），企业认证开发者免费试用 1 万次（原 5000 次），有效期 1 年，并发 2",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "国内直连"
+      ],
+      "gate_html": "<b>门槛：</b>国内手机号 / 实名认证",
+      "detail_intro": "讯飞开放平台通用文档识别（OCR 大模型）产品页：个人认证开发者免费试用 2000 次（限时翻倍，原 1000 次），企业认证开发者免费试用 1 万次（原 5000 次），有效期 1 年，并发 2",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>讯飞开放平台通用文档识别（OCR 大模型）产品页：个人认证开发者免费试用 2000 次（限时翻倍，原 1000 次），企业认证开发者免费试用 1 万次（原 5000 次），有效期 …（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "国内手机号 / 实名认证",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "国内直连",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/xfyun-ocr-model-document-free-pack/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://www.xfyun.cn/services/ocr_model\" target=\"_blank\" rel=\"noopener\">www.xfyun.cn</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://www.xfyun.cn/services/ocr_model",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/xfyun-ocr-model-document-free-pack/",
+          "https://www.xfyun.cn/services/ocr_model"
+        ],
+        "groups": [
+          [
+            "讯飞开放平台通用文档识别"
+          ],
+          [
+            "2000 次",
+            "2000次"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "xfyun-simultaneous-interpretation-20h-free-pack",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "讯飞开放平台同声传译免费包（20 小时，5 路并发，90 天有效） 讯飞开放平台同声传译免费 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#0e7490",
+      "icon_char": "讯",
+      "title": "讯飞开放平台同声传译免费包（20 小时，5 路并发，90 天有效）",
+      "vendor": "讯飞开放平台同声传译免费 · 大模型 API",
+      "badges": [],
+      "quota": "讯飞开放平台同声传译产品页「免费包」：免费使用",
+      "intro": "讯飞开放平台同声传译产品页「免费包」：免费使用，时长 20 小时，并发 5 路，有效期 90 天，单价标「免费」",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "国内直连"
+      ],
+      "gate_html": "<b>门槛：</b>国内手机号",
+      "detail_intro": "讯飞开放平台同声传译产品页「免费包」：免费使用，时长 20 小时，并发 5 路，有效期 90 天，单价标「免费」",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>讯飞开放平台同声传译产品页「免费包」：免费使用，时长 20 小时，并发 5 路，有效期 90 天，单价标「免费」（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "国内手机号",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "国内直连",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/xfyun-simultaneous-interpretation-20h-free-pack/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://www.xfyun.cn/services/msi\" target=\"_blank\" rel=\"noopener\">www.xfyun.cn</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://www.xfyun.cn/services/msi",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/xfyun-simultaneous-interpretation-20h-free-pack/",
+          "https://www.xfyun.cn/services/msi"
+        ],
+        "groups": [
+          [
+            "讯飞开放平台同声传译免费"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "howtofix-register-50-usd-free-credits",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "HowToFix 注册送 50 美元额度：免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash HowToFix 大模型 API 免费 额度 赛博鸡蛋",
+      "icon_color": "#0e7490",
+      "icon_char": "H",
+      "title": "HowToFix 注册送 50 美元额度：免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash",
+      "vendor": "HowToFix · 大模型 API",
+      "badges": [],
+      "quota": "免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash - 赛博鸡蛋 跳到",
+      "intro": "HowToFix 模型网关注册送 50 美元额度，不需要绑卡，可免费调用 grok-4.7、deepseek-v4.1-flash 等模型，一个 Key 调 12 家上游厂商，注册赠送额度永久有效。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>开放 API 免绑卡 无需预充值",
+      "detail_intro": "HowToFix 模型网关注册送 50 美元额度，不需要绑卡，可免费调用 grok-4.7、deepseek-v4.1-flash 等模型，一个 Key 调 12 家上游厂商，注册赠送额度永久有效。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash - 赛博鸡蛋 跳到正文 赛博鸡蛋 福利 每日福利 专题 使用指南 搜索福利或模型 / 0 投稿 汇总目录 免费 AI API 2026黑色星期五 学生优惠 个人 AI 助手 工具与模型 AI Agent 优惠 ChatGPT 优惠 Codex 优惠 Claude 优惠 DeepSeek 优惠 WorkBuddy 优惠 首页 / 免费试用额度 / HowToFix / HowToFix 注册送 50 美元额度：免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash HowToFix 免费试用额度 免费 更新 2026-11-30 HowToFix 注册送 50 美元额度：免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash HowToFix 模型网关注册送 50 美元额度，不需要绑卡，可免费调用 grok-4.7、deepseek-v4.1-flash 等模型，一个 Key 调 12 家上游厂商，注册赠送额度永久有效。 额度：注册送 50 美元额度，不需要绑卡（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "开放 API 免绑卡 无需预充值",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "全球",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/450-howtofix-register-50-usd-free-credits\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://howtofix.id/\" target=\"_blank\" rel=\"noopener\">howtofix.id</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://howtofix.id/",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/450-howtofix-register-50-usd-free-credits",
+          "https://howtofix.id/"
+        ],
+        "groups": [
+          [
+            "HowToFix"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "tencent-lighthouse-workbuddy-expert-free-month-2c2g",
+      "article_class": "card",
+      "cat": "云服务",
+      "scope": "",
+      "expiry": "2026-12-31T23:59:59+08:00",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "腾讯云轻量服务器免费领 1 个月：WorkBuddy 召唤专家得 2核2G4M 腾讯云轻量服务器免费领  云服务 免费 额度 赛博鸡蛋",
+      "icon_color": "#087f5b",
+      "icon_char": "腾",
+      "title": "腾讯云轻量服务器免费领 1 个月：WorkBuddy 召唤专家得 2核2G4M",
+      "vendor": "腾讯云轻量服务器免费领  · 云服务",
+      "badges": [
+        {
+          "cls": "badge-amber",
+          "text": "2026-12-31 到期"
+        }
+      ],
+      "quota": "0 元新购入门型 2核2G4M 轻量服务器 1 个月",
+      "intro": "WorkBuddy 个人版用户召唤腾讯轻量云专家并完成授权与一次对话，可 0 元领取腾讯云入门型 2核2G4M 轻量服务器 1 个月，每日限量 900 台，活动至 2026 年 12 月 31 日。",
+      "pills": [
+        "云服务",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>客户端 / Web 无需预充值",
+      "detail_intro": "WorkBuddy 个人版用户召唤腾讯轻量云专家并完成授权与一次对话，可 0 元领取腾讯云入门型 2核2G4M 轻量服务器 1 个月，每日限量 900 台，活动至 2026 年 12 月 31 日。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>0 元新购入门型 2核2G4M 轻量服务器 1 个月，每日限量 900 台（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "客户端 / Web 无需预充值",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "中国大陆（北",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。到期后可能自动转付费，账户有余额的留意扣费。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "2026-12-31（北京时间）",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/451-tencent-lighthouse-workbuddy-expert-free-month-2c2g\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://cloud.tencent.com/developer/article/2727729\" target=\"_blank\" rel=\"noopener\">cloud.tencent.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "⏳ 2026-12-31 截止",
+      "go_url": "https://cloud.tencent.com/developer/article/2727729",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/451-tencent-lighthouse-workbuddy-expert-free-month-2c2g",
+          "https://cloud.tencent.com/developer/article/2727729"
+        ],
+        "groups": [
+          [
+            "腾讯云轻量服务器免费领 "
+          ],
+          [
+            "0 元",
+            "0元"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "baidu-miaoda-free-points-daily-100",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "百度秒哒应用搭建免费版：注册送 300 秒点，每日登录再领 100 百度秒哒应用搭建免费版： 大模型 API 免费 额度 赛博鸡蛋",
+      "icon_color": "#087f5b",
+      "icon_char": "百",
+      "title": "百度秒哒应用搭建免费版：注册送 300 秒点，每日登录再领 100",
+      "vendor": "百度秒哒应用搭建免费版： · 大模型 API",
+      "badges": [],
+      "quota": "注册 300 + 首次登录 App 300 + 每日 100 秒点",
+      "intro": "百度秒哒免费版注册送 300 秒点，首次登录 App 再送 300 秒点，每天登录再领 100 秒点（每月最多 700）。秒点可用来生成和发布应用，免费秒点 15 天有效。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>客户端 / Web 免绑卡 无需预充值",
+      "detail_intro": "百度秒哒免费版注册送 300 秒点，首次登录 App 再送 300 秒点，每天登录再领 100 秒点（每月最多 700）。秒点可用来生成和发布应用，免费秒点 15 天有效。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>注册 300 + 首次登录 App 300 + 每日 100 秒点，每月最多 700（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "客户端 / Web 免绑卡 无需预充值",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "全球",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/455-baidu-miaoda-free-points-daily-100\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://cloud.baidu.com/doc/MIAODA/s/Pmih6khzs\" target=\"_blank\" rel=\"noopener\">cloud.baidu.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://cloud.baidu.com/doc/MIAODA/s/Pmih6khzs",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/455-baidu-miaoda-free-points-daily-100",
+          "https://cloud.baidu.com/doc/MIAODA/s/Pmih6khzs"
+        ],
+        "groups": [
+          [
+            "百度秒哒应用搭建免费版："
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "zhipu-glm-coding-plan-7day-trial-card-reissue",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "智谱 GLM Coding Plan 体验卡：新用户 2000 积分免费用 7 天，可用 GLM-5.4 智谱 大模型 API 免费 额度 赛博鸡蛋",
+      "icon_color": "#b45309",
+      "icon_char": "智",
+      "title": "智谱 GLM Coding Plan 体验卡：新用户 2000 积分免费用 7 天，可用 GLM-5.4",
+      "vendor": "智谱 · 大模型 API",
+      "badges": [],
+      "quota": "7 天体验卡 2000 积分",
+      "intro": "智谱 GLM Coding Plan 7 天体验卡免费领 2000 积分，可用 GLM-5.4，仅限新用户领取，领取后立即生效、第 7 天到期。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>API + 客户端 免绑卡 无需预充值",
+      "detail_intro": "智谱 GLM Coding Plan 7 天体验卡免费领 2000 积分，可用 GLM-5.4，仅限新用户领取，领取后立即生效、第 7 天到期。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>7 天体验卡 2000 积分（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "API + 客户端 免绑卡 无需预充值",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "中国",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/457-zhipu-glm-coding-plan-7day-trial-card-reissue\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://bigmodel.cn/activity/trial-card/PU9MTWG0PM\" target=\"_blank\" rel=\"noopener\">bigmodel.cn</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/457-zhipu-glm-coding-plan-7day-trial-card-reissue",
+          "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM"
+        ],
+        "groups": [
+          [
+            "智谱"
+          ],
+          [
+            "2000 积分",
+            "2000积分"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "prized-new-workspace-30-usd-free-credit",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-02",
+      "added": "2026-12-02",
+      "search": "Prized 新用户送 30 美元额度，免绑卡开云端开发机跑编码 Agent Prized 大模型 API 免费 额度 赛博鸡蛋",
+      "icon_color": "#5f3dc4",
+      "icon_char": "P",
+      "title": "Prized 新用户送 30 美元额度，免绑卡开云端开发机跑编码 Agent",
+      "vendor": "Prized · 大模型 API",
+      "badges": [],
+      "quota": "新工作区送 30 美元额度",
+      "intro": "Prized 给每个新工作区送 30 美元额度，免绑卡。额度可开一台云端开发机跑编码 Agent，Small 规格（4 vCPU / 16 GB）全天运行约 9 天，Nano 规格约 3 个月。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>API + 客户端 免绑卡 无需预充值",
+      "detail_intro": "Prized 给每个新工作区送 30 美元额度，免绑卡。额度可开一台云端开发机跑编码 Agent，Small 规格（4 vCPU / 16 GB）全天运行约 9 天，Nano 规格约 3 个月。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>新工作区送 30 美元额度，每人一次，免绑卡（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "API + 客户端 免绑卡 无需预充值",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "全球",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/458-prized-new-workspace-30-usd-free-credit\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://prized.dev/docs/billing#free-credit\" target=\"_blank\" rel=\"noopener\">prized.dev</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://prized.dev/docs/billing#free-credit",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/458-prized-new-workspace-30-usd-free-credit",
+          "https://prized.dev/docs/billing#free-credit"
+        ],
+        "groups": [
+          [
+            "Prized"
           ]
         ],
         "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
