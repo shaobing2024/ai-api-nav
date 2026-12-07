@@ -1,13 +1,14 @@
-# 待人工复核（2026-12-06 自动复查）
+# 待人工复核（2026-12-07 自动复查）
 
 ## 已自动上架
 
-- **baichuan-new-user-80-yuan-credit**：百川智能开放平台新用户 ¥80 API 赠金（3 个月有效）（来源：https://platform.baichuan-ai.com/prices）
-- **scoutcode-scout-free-coding-agent-200-requests-daily**：ScoutCode Scout 免费编程 Agent（无需账号每天 200 次请求，免费账号 400 次）（来源：https://scoutcode.dev）
-- **vlm-run-starter-10-usd-signup-balance**：VLM Run 视觉模型 API 注册赠 $10 余额（另有免 Key 匿名调用）（来源：https://vlm.run/pricing）
-- **voicegain-free-50-usd-signup-credit**：Voicegain 语音转写 API 注册赠 $50 额度（免绑卡）（来源：https://www.voicegain.ai/pricing）
-- **prior-labs-tabpfn-4-plus-free-api**：Prior Labs 免费 API 可用 TabPFN-4-Plus：新账号前 14 天 2000 万计算 Token（来源：https://priorlabs.ai/pricing）
-- **tencent-qclaw-openclaw-cloud-server-free-migration**：腾讯云 OpenClaw 云服务器免费领 1 个月，QClaw 迁移成功再续 3 个月（来源：https://cloud.tencent.com/act/cps/redirect?redirect=39063&amp;cps_key=74b5bf8b8f3e79dc204a6bfd4a69042d）
+- **meoo-free-plan-5000-credits-daily-500**：秒悟 Meoo（阿里云 AI 应用生成）免费版：新用户登录送 5,000 积分，每日登录再送 500 积分（来源：https://meoo.com/）
+- **modelbest-minicpm-platform-newuser-100-points**：面壁智能 MiniCPM 开放平台新用户 100 积分（官方称可免费体验千万级 Tokens）（来源：https://platform.modelbest.cn/）
+- **qianwenai-platform-newuser-free-quota-1m-per-model**：千问AI平台（阿里云 qianwenai.com）新用户免费额度：每个模型通常 100 万 Token，90 天有效（来源：https://www.qianwenai.com/）
+- **devin-indie-devs-gaming-credits**：Devin 独立游戏开发者计划：起步 1337 美元额度，发视频再得 7500 美元（来源：https://devin.ai/gaming-credits）
+- **coze-daily-login-120-credits-dec2026**：扣子个人版每日登录领 120 积分：含免费版，限时翻倍至 12 月 15 日（来源：https://docs.coze.cn/coze-brand-upgrade-for-personal）
+- **surething-free-500-credits-no-card**：Surething 免费版 500 积分免绑卡：可用 Fable 5.2、Opus 5.5、Sonnet 5.5 与 G（来源：https://surething.io/invitation?ref=M3EMY2E9&amp;utm_source=invitation&amp;utm_medium=copy_link&amp;utm_campaign=copy_link）
+- **doubao-teacher-1000-yuan-membership-6-months**：豆包教师专属会员免费领 6 个月：价值 1000 元，每月 150 秒视频 + 50 张图片（来源：https://www.doubao.com/education）
 
 ## 模式未命中（数据未改动）
 
@@ -15,7 +16,8 @@
 
 ## 即将到期
 
-- **doubao-work-luckin-1000-credits**：7 天后到期（2026-12-13）
+- **doubao-work-luckin-1000-credits**：6 天后到期（2026-12-13）
+- **workbuddy-intl-deepseek-v41-flash-free-dec**：7 天后到期（2026-12-14）
 
 ## 来源站读取说明
 
