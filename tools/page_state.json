@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "deals": {
     "crouton": {
       "status": "ok",
       "detail": "",
-      "hash": "32fb7e90a17c"
+      "hash": "8631cb071f30"
     },
     "siliconflow": {
       "status": "ok",
       "detail": "",
-      "hash": "03b287ff30ae"
+      "hash": "21b1eb089168"
     },
     "bigmodel": {
       "status": "ok",
       "detail": "",
-      "hash": "99818b2e0791"
+      "hash": "a2d452f22791"
     },
     "tokenhub": {
       "status": "ok",
       "detail": "",
-      "hash": "6938736a36a7"
+      "hash": "6c2a9b46385d"
     },
     "inception": {
       "status": "ok",
       "detail": "",
-      "hash": "4ab5cca29350"
+      "hash": "6df24e658866"
     },
     "openrouter-free": {
       "status": "ok",
@@ -39,12 +39,12 @@
     "tingwu": {
       "status": "ok",
       "detail": "",
-      "hash": "ad46ed3c96d3"
+      "hash": "8d54c3075371"
     },
     "coze": {
       "status": "needs_review",
       "detail": "未命中：1,500 或 1500",
-      "hash": "11e3c6a41e2e"
+      "hash": "2d2530b6d6df"
     },
     "workers-ai": {
       "status": "ok",
@@ -54,32 +54,32 @@
     "azure-students": {
       "status": "ok",
       "detail": "",
-      "hash": "ccf4f6f037f3"
+      "hash": "b82c44d1c394"
     },
     "upstash-box": {
       "status": "ok",
       "detail": "",
-      "hash": "91061c5a4d38"
+      "hash": "fde53035de6e"
     },
     "zcode": {
       "status": "ok",
       "detail": "",
-      "hash": "d2020fdea389"
+      "hash": "f04c9fbf44b1"
     },
     "copilot": {
       "status": "ok",
       "detail": "",
-      "hash": "3415a47568dc"
+      "hash": "7eb3da95a20c"
     },
     "gemini-cli": {
       "status": "ok",
       "detail": "",
-      "hash": "e62bb0934b01"
+      "hash": "3cb03135ed66"
     },
     "kaggle": {
       "status": "ok",
       "detail": "",
-      "hash": "2d7b788dd584"
+      "hash": "d154fcf3ee6a"
     },
     "aistudio": {
       "status": "ok",
@@ -89,17 +89,17 @@
     "daytona": {
       "status": "ok",
       "detail": "",
-      "hash": "9dcc1eda2a54"
+      "hash": "c36339387eea"
     },
     "simular-box-free-5000-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "4e9aaf47c137"
+      "hash": "e4260c6d566d"
     },
     "meshy-z-axis-awards-1000-free-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "389304b540e1"
+      "hash": "51ef3c33a41d"
     },
     "aliyun-pai-dlc-free-trial-100-cuh": {
       "status": "ok",
@@ -119,7 +119,7 @@
     "isaacus-100-free-credits-new-users": {
       "status": "ok",
       "detail": "",
-      "hash": "72ba7f7ce5c2"
+      "hash": "d9b7e08675ee"
     },
     "axforge-free-3m-serverless-tokens-monthly": {
       "status": "ok",
@@ -139,7 +139,7 @@
     "opengame-game-jam-1-elevenlabs-creator-free-month-meshy-pro-1-usd": {
       "status": "ok",
       "detail": "",
-      "hash": "64e958a974e2"
+      "hash": "d6409b3ecd75"
     },
     "qoder-cn-qwen38-flash-free-daily-credits": {
       "status": "ok",
@@ -149,7 +149,7 @@
     "amd-radeon-token-factory": {
       "status": "ok",
       "detail": "",
-      "hash": "8f8f873a366b"
+      "hash": "dd8d8c21fb51"
     },
     "ant-ling-api-free-daily": {
       "status": "ok",
@@ -184,17 +184,17 @@
     "pitch-free-plan-unlimited-decks-500-ai-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "d45eb27def72"
+      "hash": "40a552123f19"
     },
     "sembly-free-plan-5-meeting-hours": {
       "status": "ok",
       "detail": "",
-      "hash": "52a26b96c365"
+      "hash": "cece7f5a9fd0"
     },
     "sensetime-raccoon-free-300-daily-points": {
       "status": "ok",
       "detail": "",
-      "hash": "637b74d14a80"
+      "hash": "4100f302b589"
     },
     "unreal-speech-free-250k-characters-monthly": {
       "status": "ok",
@@ -209,7 +209,7 @@
     "stackai-free-plan-500-runs-monthly": {
       "status": "ok",
       "detail": "",
-      "hash": "e8bc14567e6d"
+      "hash": "c0bbd2240019"
     },
     "tavily-student-4-months-4000-credits": {
       "status": "ok",
@@ -229,32 +229,32 @@
     "datalab-free-10-usd-credit-document-ocr-api": {
       "status": "ok",
       "detail": "",
-      "hash": "536029ef0e73"
+      "hash": "cd787a6ca8fb"
     },
     "netlify-free-300-credits-agent-runners-ai-gateway": {
       "status": "ok",
       "detail": "",
-      "hash": "04ffa4eefb00"
+      "hash": "0a5374b81d4a"
     },
     "ocrspace-free-ocr-api-25000-monthly": {
       "status": "ok",
       "detail": "",
-      "hash": "ce20a86ec1e6"
+      "hash": "21df9ea52444"
     },
     "reducto-standard-150-usd-free-usage-document-api": {
       "status": "ok",
       "detail": "",
-      "hash": "7bbc267d480b"
+      "hash": "8865ff356df3"
     },
     "parallel-signup-20-free-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "eec8b31bc518"
+      "hash": "247afc69d8fd"
     },
     "liberclaw-free-ai-agent-24-7": {
       "status": "ok",
       "detail": "",
-      "hash": "303718b2cbca"
+      "hash": "f16f5d7b13f4"
     },
     "aliyun-agentbay-newuser-100-points-voucher": {
       "status": "ok",
@@ -269,17 +269,17 @@
     "qwennote-standard-free-300-min-transcription": {
       "status": "ok",
       "detail": "",
-      "hash": "b9554d5d9b54"
+      "hash": "73f29aee03f1"
     },
     "qwenwork-personal-free-plan-300-points": {
       "status": "ok",
       "detail": "",
-      "hash": "5929a51f5f60"
+      "hash": "0acf44a28b5c"
     },
     "upstash-box-free-tier": {
       "status": "ok",
       "detail": "",
-      "hash": "b6a43aa0e61a"
+      "hash": "31ef77266bc1"
     },
     "aliyun-dashvector-free-trial-cluster-1-month": {
       "status": "ok",
@@ -304,7 +304,7 @@
     "flyio-free-plan-5-usd-monthly": {
       "status": "ok",
       "detail": "",
-      "hash": "9d7871317a89"
+      "hash": "91fe292ce637"
     },
     "infomaniak-ai-tools-1m-free-credits-kimi-k26": {
       "status": "ok",
@@ -319,12 +319,12 @@
     "kiro-10k-bonus-credits-paid": {
       "status": "ok",
       "detail": "",
-      "hash": "c013a0f29e11"
+      "hash": "f55eb0e4b613"
     },
     "chatgpt-business-banked-reset-fast-mode-dec2026": {
       "status": "ok",
       "detail": "",
-      "hash": "bf60e3c2a21e"
+      "hash": "3abbdbc690e9"
     },
     "builder-io-free-plan-60-agent-credits-monthly": {
       "status": "ok",
@@ -334,37 +334,37 @@
     "dust-free-seat-500-credits-lifetime": {
       "status": "ok",
       "detail": "",
-      "hash": "e7dd5ac2e618"
+      "hash": "35e67a70c576"
     },
     "figma-starter-500-ai-credits-monthly": {
       "status": "ok",
       "detail": "",
-      "hash": "43cdc6e7c476"
+      "hash": "c07b741d8907"
     },
     "firecrawl-api-free-1000-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "babedbc66c21"
+      "hash": "33260857da83"
     },
     "zapier-mcp-free-tool-calls-jan2027": {
       "status": "ok",
       "detail": "",
-      "hash": "632361d43140"
+      "hash": "a7e955e12a89"
     },
     "pinecone-double-embedding-tokens-dec2026": {
       "status": "ok",
       "detail": "",
-      "hash": "21afe5ca7453"
+      "hash": "9f9e3d98f73a"
     },
     "cloudflare-workers-free-email-sending-verified-addresses": {
       "status": "ok",
       "detail": "",
-      "hash": "0d615a606925"
+      "hash": "b5473644f6b6"
     },
     "chatgpt-codex-banked-reset-gpt62-billing-fix-nov2026": {
       "status": "ok",
       "detail": "",
-      "hash": "d992ebd47433"
+      "hash": "8c4ba011a497"
     },
     "ibm-watson-nlu-lite-30k-items": {
       "status": "ok",
@@ -389,17 +389,17 @@
     "privjet-free-esim-1gb-74-countries": {
       "status": "ok",
       "detail": "",
-      "hash": "eb75b4ea97c6"
+      "hash": "5d3e4387467c"
     },
     "travelgoogoo-visa-free-esim-apac-nov2026": {
       "status": "ok",
       "detail": "",
-      "hash": "49af52d9649e"
+      "hash": "c70463a98850"
     },
     "qoder-research-program-20000-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "066abeca7f7a"
+      "hash": "1fb42bca6d00"
     },
     "entrim-serverless-llm-api-10-usd-free-credits": {
       "status": "ok",
@@ -429,17 +429,17 @@
     "zhipu-autoclaw-2-2-0-upgrade-5000-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "bcfe702daa5b"
+      "hash": "0f5fa5957b90"
     },
     "teleai-xing4-1-preview-1b-tokens-free": {
       "status": "ok",
       "detail": "",
-      "hash": "e36956733c24"
+      "hash": "1fe7a4efb9e2"
     },
     "almond-esim-japan-1gb-free-new-user": {
       "status": "ok",
       "detail": "",
-      "hash": "4affeb6dc58d"
+      "hash": "790d219a10c3"
     },
     "meshy-ai-free-100-monthly-credits": {
       "status": "ok",
@@ -464,22 +464,22 @@
     "huawei-codearts-register-300-student-4000-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "c485543a69c1"
+      "hash": "873a4736ccfb"
     },
     "doubao-work-luckin-1000-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "6ab967bdfcaa"
+      "hash": "790cf20267da"
     },
     "ccode-free-plan-10-usd-monthly-credits-github": {
       "status": "ok",
       "detail": "",
-      "hash": "cf0abd70361a"
+      "hash": "9a0e98f6b0f6"
     },
     "chatgpt-business-plugin-credit-promotions": {
       "status": "ok",
       "detail": "",
-      "hash": "c89955ee91e0"
+      "hash": "364be21b8b5c"
     },
     "xfyun-invoice-recognition-2000-free-pack": {
       "status": "ok",
@@ -504,27 +504,27 @@
     "howtofix-register-50-usd-free-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "9b082364cb0f"
+      "hash": "ed3a1e0400e9"
     },
     "tencent-lighthouse-workbuddy-expert-free-month-2c2g": {
       "status": "ok",
       "detail": "",
-      "hash": "982ddb52ff8f"
+      "hash": "b742b1e8c0ec"
     },
     "baidu-miaoda-free-points-daily-100": {
       "status": "ok",
       "detail": "",
-      "hash": "4110a901fcbb"
+      "hash": "f08aa9091b89"
     },
     "zhipu-glm-coding-plan-7day-trial-card-reissue": {
       "status": "ok",
       "detail": "",
-      "hash": "7b85f1d6d46e"
+      "hash": "6a2d502563c2"
     },
     "prized-new-workspace-30-usd-free-credit": {
       "status": "ok",
       "detail": "",
-      "hash": "7b00f8bbc282"
+      "hash": "d9ef04d06456"
     },
     "articul8-bivia-1b-free-tokens": {
       "status": "ok",
@@ -549,12 +549,12 @@
     "gladia-new-account-50-eur-transcription-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "1aa661c5d6f1"
+      "hash": "7676675bbb5a"
     },
     "qualia-new-account-50-free-gpu-hours": {
       "status": "ok",
       "detail": "",
-      "hash": "6ef7f74ff488"
+      "hash": "b4910fcc601b"
     },
     "codegpt-free-10-daily-interactions": {
       "status": "ok",
@@ -584,27 +584,27 @@
     "elevenlabs-free-10k-credits-first-month-1-usd": {
       "status": "ok",
       "detail": "",
-      "hash": "0f688eace939"
+      "hash": "59c857cd5c3a"
     },
     "modelscope-notebook-free-cpu-gpu-36-hours": {
       "status": "ok",
       "detail": "",
-      "hash": "d1bfb9ad57f3"
+      "hash": "7a96862aef05"
     },
     "deepai-code-free-250-theos-daily": {
       "status": "ok",
       "detail": "",
-      "hash": "1429e81def1d"
+      "hash": "c54ded7eb570"
     },
     "elicit-basic-free-unlimited-paper-search": {
       "status": "ok",
       "detail": "",
-      "hash": "fe88f2376f84"
+      "hash": "276ebd18a1cb"
     },
     "happyscribe-free-unlimited-recordings-10-min-upload": {
       "status": "ok",
       "detail": "",
-      "hash": "42a0a1babc38"
+      "hash": "1002ed4c4c89"
     },
     "kado-managed-free-llm-api-ad-funded": {
       "status": "ok",
@@ -619,7 +619,7 @@
     "presentations-ai-starter-free-400-credits": {
       "status": "ok",
       "detail": "",
-      "hash": "5746bb467c5d"
+      "hash": "63f9ac964e3c"
     },
     "qoder-developer-pass-ultra-open-source": {
       "status": "ok",
@@ -629,27 +629,27 @@
     "superwhisper-free-unlimited-whisper-dictation": {
       "status": "ok",
       "detail": "",
-      "hash": "eb881e681890"
+      "hash": "899477d23de3"
     },
     "tldv-free-unlimited-recording-10-ai-meetings": {
       "status": "ok",
       "detail": "",
-      "hash": "1f54e1e184a5"
+      "hash": "bdfc13b98361"
     },
     "workbuddy-intl-deepseek-v41-flash-free-dec": {
       "status": "ok",
       "detail": "",
-      "hash": "f52013bb58a7"
+      "hash": "792f7d557e33"
     },
     "devin-startups-15000-usd-credits-match": {
       "status": "ok",
       "detail": "",
-      "hash": "03d65138fb21"
+      "hash": "45f4b0b532c5"
     },
     "fireworks-nexus-pro-free-week-trial": {
       "status": "ok",
       "detail": "",
-      "hash": "cfeb75f46e0d"
+      "hash": "61176583a799"
     },
     "baichuan-new-user-80-yuan-credit": {
       "status": "ok",
@@ -674,44 +674,74 @@
     "prior-labs-tabpfn-4-plus-free-api": {
       "status": "ok",
       "detail": "",
-      "hash": "427d52928e20"
+      "hash": "751ace077702"
     },
     "tencent-qclaw-openclaw-cloud-server-free-migration": {
       "status": "ok",
       "detail": "",
-      "hash": "33d73be8d333"
+      "hash": "ae5afa840aec"
     },
     "meoo-free-plan-5000-credits-daily-500": {
       "status": "ok",
-      "detail": "自动收录",
-      "hash": null
+      "detail": "",
+      "hash": "2b90122752fb"
     },
     "modelbest-minicpm-platform-newuser-100-points": {
       "status": "ok",
-      "detail": "自动收录",
-      "hash": null
+      "detail": "",
+      "hash": "3d09beb7168a"
     },
     "qianwenai-platform-newuser-free-quota-1m-per-model": {
       "status": "ok",
-      "detail": "自动收录",
-      "hash": null
+      "detail": "",
+      "hash": "b2fa9d8f5e08"
     },
     "devin-indie-devs-gaming-credits": {
       "status": "ok",
-      "detail": "自动收录",
-      "hash": null
+      "detail": "",
+      "hash": "e7c0e40ea3b7"
     },
     "coze-daily-login-120-credits-dec2026": {
       "status": "ok",
-      "detail": "自动收录",
-      "hash": null
+      "detail": "",
+      "hash": "4eeefffc9032"
     },
     "surething-free-500-credits-no-card": {
+      "status": "ok",
+      "detail": "",
+      "hash": "96664f3a41aa"
+    },
+    "doubao-teacher-1000-yuan-membership-6-months": {
+      "status": "ok",
+      "detail": "",
+      "hash": "f7671b2884cb"
+    },
+    "aliyun-pai-eas-dlc-free-trial": {
       "status": "ok",
       "detail": "自动收录",
       "hash": null
     },
-    "doubao-teacher-1000-yuan-membership-6-months": {
+    "tencent-cloudstudio-free-compute-hours": {
+      "status": "ok",
+      "detail": "自动收录",
+      "hash": null
+    },
+    "tencent-trtc-ai-voice-free-1000min": {
+      "status": "ok",
+      "detail": "自动收录",
+      "hash": null
+    },
+    "merry-shipmas-hackathon-100-usd-openai-credits": {
+      "status": "ok",
+      "detail": "自动收录",
+      "hash": null
+    },
+    "aws-quick-plus-sellers-free-12-months": {
+      "status": "ok",
+      "detail": "自动收录",
+      "hash": null
+    },
+    "musicbuddy-register-10000-points-daily-login": {
       "status": "ok",
       "detail": "自动收录",
       "hash": null
@@ -739,6 +769,7 @@
       "https://lanmao.ai/zh/o/aliyun-ocr-monthly-free-200/",
       "https://lanmao.ai/zh/o/aliyun-pai-dlc-free-trial-100-cuh/",
       "https://lanmao.ai/zh/o/aliyun-pai-dsw-free-trial/",
+      "https://lanmao.ai/zh/o/aliyun-pai-eas-dlc-free-trial/",
       "https://lanmao.ai/zh/o/aliyun-pai-eas-free-trial-500-yuan/",
       "https://lanmao.ai/zh/o/aliyun-rds-contextdb-newuser-834-yuan/",
       "https://lanmao.ai/zh/o/amazon-q-developer-free/",
@@ -1064,6 +1095,7 @@
       "https://lanmao.ai/zh/o/tavily-student-4-months-4000-credits/",
       "https://lanmao.ai/zh/o/tencent-asr-monthly-free/",
       "https://lanmao.ai/zh/o/tencent-cloud-adp-free-plan-10k-credit/",
+      "https://lanmao.ai/zh/o/tencent-cloudstudio-free-compute-hours/",
       "https://lanmao.ai/zh/o/tencent-codebuddy/",
       "https://lanmao.ai/zh/o/tencent-docai-monthly-free/",
       "https://lanmao.ai/zh/o/tencent-face-fusion-monthly-free/",
@@ -1076,6 +1108,7 @@
       "https://lanmao.ai/zh/o/tencent-ocr-monthly-free/",
       "https://lanmao.ai/zh/o/tencent-tmt-monthly-free/",
       "https://lanmao.ai/zh/o/tencent-tokenhub-free-pack/",
+      "https://lanmao.ai/zh/o/tencent-trtc-ai-voice-free-1000min/",
       "https://lanmao.ai/zh/o/tencent-tts-free-resources/",
       "https://lanmao.ai/zh/o/tencent-voice-clone-free-pack/",
       "https://lanmao.ai/zh/o/tencent-workbuddy/",
@@ -1146,8 +1179,6 @@
       "https://lanmao.ai/zh/o/zilliz-cloud-free-5gb-2-5m-vcus/"
     ],
     "赛博鸡蛋": [
-      "https://jidan.si/free/438-zhipu-autoclaw-2-2-0-upgrade-5000-credits",
-      "https://jidan.si/free/439-teleai-xing4-1-preview-1b-tokens-free",
       "https://jidan.si/free/440-almond-esim-japan-1gb-free-new-user",
       "https://jidan.si/free/442-huawei-codearts-register-300-student-4000-credits",
       "https://jidan.si/free/444-doubao-work-luckin-1000-credits",
@@ -1161,7 +1192,6 @@
       "https://jidan.si/free/461-gladia-new-account-50-eur-transcription-credits",
       "https://jidan.si/free/470-elevenlabs-free-10k-credits-first-month-1-usd",
       "https://jidan.si/free/475-modelscope-notebook-free-cpu-gpu-36-hours",
-      "https://jidan.si/free/480-zcode-weekend-build-100m-glm-5-4-tokens-1204",
       "https://jidan.si/free/482-devin-startups-15000-usd-credits-match",
       "https://jidan.si/free/485-fireworks-nexus-pro-free-week-trial",
       "https://jidan.si/free/492-prior-labs-tabpfn-4-plus-free-api",
@@ -1169,7 +1199,10 @@
       "https://jidan.si/free/497-devin-indie-devs-gaming-credits",
       "https://jidan.si/free/500-coze-daily-login-120-credits-dec2026",
       "https://jidan.si/free/501-surething-free-500-credits-no-card",
-      "https://jidan.si/free/502-doubao-teacher-1000-yuan-membership-6-months"
+      "https://jidan.si/free/502-doubao-teacher-1000-yuan-membership-6-months",
+      "https://jidan.si/free/507-merry-shipmas-hackathon-100-usd-openai-credits",
+      "https://jidan.si/free/508-aws-quick-plus-sellers-free-12-months",
+      "https://jidan.si/free/510-musicbuddy-register-10000-points-daily-login"
     ],
     "白嫖计": [
       "ai360",
