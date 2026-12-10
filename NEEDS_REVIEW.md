@@ -1,11 +1,14 @@
-# 待人工复核（2026-12-09 自动复查）
+# 待人工复核（2026-12-10 自动复查）
 
 ## 已自动上架
 
-- **devzero-nautili-free-100-requests-daily**：DevZero Nautili LLM 网关免费档（每天 100 次请求，20+ 开源模型）（来源：https://www.devzero.io/pricing/inference）
-- **landingai-ade-explore-1000-free-credits**：LandingAI 文档解析 ADE（Explore 档 1000 免费 credits）（来源：https://ade.landing.ai/）
-- **moondream-cloud-free-5-usd-monthly-credits**：Moondream Cloud 视觉模型 API（免费工作区每月 5 美元用量）（来源：https://moondream.ai/pricing）
-- **wiro-students-up-to-200-usd-credits**：Wiro 学生免费领最高 200 美元额度：免绑卡调用 FLUX.2、Nano Banana 与 Seedance（来源：https://wiro.ai/student）
+- **heydeer-free-300-monthly-credits-code-review**：HeyDeer AI 代码审查 Free 档（每月 300 credits，首月 1,000，含私有仓库）（来源：https://heydeer.ai/pricing）
+- **minimax-code-daily-checkin-free-points**：MiniMax Code 每日签到免费积分（每天 400 积分，连签满一周共 4,000 积分）（来源：https://agent.minimax.io/download）
+- **zcode-start-plan-free-trial-5-days**：ZCode Start Plan 新用户 5 天体验（GLM-5.4 每天 300 万 + GLM-5.3-Flash （来源：https://zcode.z.ai/en）
+- **zhipu-autoclaw-xiaohongshu-experience-1000-credits**：智谱 AutoClaw 发小红书体验笔记领 1000 积分，约合 1000 万 Tokens（来源：https://autoclaw.z.ai/cn/blog/news/Follow-Autoclaw-Season1/）
+- **sensetime-raccoon-9000-credits-minimax-m4**：商汤小浣熊送 9000 积分可用 MiniMax-M4：约 2 亿 Token，每日签到 300 积分（来源：https://xiaohuanxiong.com/events/refer?code=5a327c83d7cf4219aa0e0d98ea9273a9）
+- **115-life-18th-anniversary-long-term-storage**：115 生活老用户免费领 5T-100T 永久存储空间：18 周年三重礼，抽长期 VIP 与 18000 元现金（来源：https://115.com/storage/endorse）
+- **google-ai-pro-device-offers-xiaomi-honor-oppo-vivo-chromebook**：谷歌 Google AI Pro 购机免费送：小米荣耀 OPPO vivo 送 3 个月，Chromebook Plus（来源：https://one.google.com/offer/terms-and-conditions/xiaomi_3month_aip_trial）
 
 ## 模式未命中（数据未改动）
 
@@ -13,10 +16,10 @@
 
 ## 即将到期
 
-- **teleai-xing4-1-preview-1b-tokens-free**：6 天后到期（2026-12-15）
-- **doubao-work-luckin-1000-credits**：4 天后到期（2026-12-13）
-- **workbuddy-intl-deepseek-v41-flash-free-dec**：5 天后到期（2026-12-14）
-- **coze-daily-login-120-credits-dec2026**：6 天后到期（2026-12-15）
+- **teleai-xing4-1-preview-1b-tokens-free**：5 天后到期（2026-12-15）
+- **doubao-work-luckin-1000-credits**：3 天后到期（2026-12-13）
+- **workbuddy-intl-deepseek-v41-flash-free-dec**：4 天后到期（2026-12-14）
+- **coze-daily-login-120-credits-dec2026**：5 天后到期（2026-12-15）
 
 ## 来源站读取说明
 
