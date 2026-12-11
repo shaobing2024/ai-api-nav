@@ -1,14 +1,16 @@
-# 待人工复核（2026-12-10 自动复查）
+# 待人工复核（2026-12-11 自动复查）
 
 ## 已自动上架
 
-- **heydeer-free-300-monthly-credits-code-review**：HeyDeer AI 代码审查 Free 档（每月 300 credits，首月 1,000，含私有仓库）（来源：https://heydeer.ai/pricing）
-- **minimax-code-daily-checkin-free-points**：MiniMax Code 每日签到免费积分（每天 400 积分，连签满一周共 4,000 积分）（来源：https://agent.minimax.io/download）
-- **zcode-start-plan-free-trial-5-days**：ZCode Start Plan 新用户 5 天体验（GLM-5.4 每天 300 万 + GLM-5.3-Flash （来源：https://zcode.z.ai/en）
-- **zhipu-autoclaw-xiaohongshu-experience-1000-credits**：智谱 AutoClaw 发小红书体验笔记领 1000 积分，约合 1000 万 Tokens（来源：https://autoclaw.z.ai/cn/blog/news/Follow-Autoclaw-Season1/）
-- **sensetime-raccoon-9000-credits-minimax-m4**：商汤小浣熊送 9000 积分可用 MiniMax-M4：约 2 亿 Token，每日签到 300 积分（来源：https://xiaohuanxiong.com/events/refer?code=5a327c83d7cf4219aa0e0d98ea9273a9）
-- **115-life-18th-anniversary-long-term-storage**：115 生活老用户免费领 5T-100T 永久存储空间：18 周年三重礼，抽长期 VIP 与 18000 元现金（来源：https://115.com/storage/endorse）
-- **google-ai-pro-device-offers-xiaomi-honor-oppo-vivo-chromebook**：谷歌 Google AI Pro 购机免费送：小米荣耀 OPPO vivo 送 3 个月，Chromebook Plus（来源：https://one.google.com/offer/terms-and-conditions/xiaomi_3month_aip_trial）
+- **azure-ai-custom-vision-f0-10k-predictions-monthly**：Azure AI Custom Vision 免费层：每月 1 万次预测 + 每月 1 小时训练（来源：https://azure.microsoft.com/en-us/products/ai-services/ai-custom-vision）
+- **azure-ai-immersive-reader-3m-chars-monthly**：Azure AI Immersive Reader 沉浸式阅读器：每月 300 万字符免费（来源：https://azure.microsoft.com/en-us/products/ai-services/ai-immersive-reader）
+- **typecast-free-plan-3000-lifetime-credits**：Typecast 免费档（AI 配音：不限次试听，终身 3000 下载 credits）（来源：https://typecast.ai/pricing）
+- **deepgram-new-user-200-usd-free-credits**：Deepgram 新用户送 200 美元额度：语音转文字、文字转语音、语音 Agent 都能做（来源：https://deepgram.com/pricing）
+- **speechmatics-new-user-100-usd-free-credits**：Speechmatics 新用户送 100 美元额度：55 种语言语音转文字，约 625 小时（来源：https://www.speechmatics.com/pricing）
+- **sandbase-100-free-api-calls-per-day**：SandBase 每天免费 100 次调用：一个 Key 调模型、数据接口和代码沙箱（来源：https://www.sandbase.ai/）
+- **claude-duet-december-500-usd-weekly-credit**：Anthropic Claude Duet 每周送 500 美元额度：Pro/Max/Ultra/Team 用户可用至 （来源：https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer）
+- **asari-ai-new-user-20-usd-free-credits**：Asari AI 新用户送 20 美元额度：500+ Tokens/秒调 DeepSeek V4.1 Flash（来源：https://asari.ai/）
+- **google-maps-demo-key-100-calls-daily**：谷歌地图 Demo Key：免绑卡，每天每 API 免费 100 次调用（来源：https://developers.google.com/maps/demo-key）
 
 ## 模式未命中（数据未改动）
 
@@ -16,10 +18,11 @@
 
 ## 即将到期
 
-- **teleai-xing4-1-preview-1b-tokens-free**：5 天后到期（2026-12-15）
-- **doubao-work-luckin-1000-credits**：3 天后到期（2026-12-13）
-- **workbuddy-intl-deepseek-v41-flash-free-dec**：4 天后到期（2026-12-14）
-- **coze-daily-login-120-credits-dec2026**：5 天后到期（2026-12-15）
+- **opengame-game-jam-1-elevenlabs-creator-free-month-meshy-pro-1-usd**：7 天后到期（2026-12-18）
+- **teleai-xing4-1-preview-1b-tokens-free**：4 天后到期（2026-12-15）
+- **doubao-work-luckin-1000-credits**：2 天后到期（2026-12-13）
+- **workbuddy-intl-deepseek-v41-flash-free-dec**：3 天后到期（2026-12-14）
+- **coze-daily-login-120-credits-dec2026**：4 天后到期（2026-12-15）
 
 ## 来源站读取说明
 
