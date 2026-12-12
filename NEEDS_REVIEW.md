@@ -1,16 +1,11 @@
-# 待人工复核（2026-12-11 自动复查）
+# 待人工复核（2026-12-12 自动复查）
 
 ## 已自动上架
 
-- **azure-ai-custom-vision-f0-10k-predictions-monthly**：Azure AI Custom Vision 免费层：每月 1 万次预测 + 每月 1 小时训练（来源：https://azure.microsoft.com/en-us/products/ai-services/ai-custom-vision）
-- **azure-ai-immersive-reader-3m-chars-monthly**：Azure AI Immersive Reader 沉浸式阅读器：每月 300 万字符免费（来源：https://azure.microsoft.com/en-us/products/ai-services/ai-immersive-reader）
-- **typecast-free-plan-3000-lifetime-credits**：Typecast 免费档（AI 配音：不限次试听，终身 3000 下载 credits）（来源：https://typecast.ai/pricing）
-- **deepgram-new-user-200-usd-free-credits**：Deepgram 新用户送 200 美元额度：语音转文字、文字转语音、语音 Agent 都能做（来源：https://deepgram.com/pricing）
-- **speechmatics-new-user-100-usd-free-credits**：Speechmatics 新用户送 100 美元额度：55 种语言语音转文字，约 625 小时（来源：https://www.speechmatics.com/pricing）
-- **sandbase-100-free-api-calls-per-day**：SandBase 每天免费 100 次调用：一个 Key 调模型、数据接口和代码沙箱（来源：https://www.sandbase.ai/）
-- **claude-duet-december-500-usd-weekly-credit**：Anthropic Claude Duet 每周送 500 美元额度：Pro/Max/Ultra/Team 用户可用至 （来源：https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer）
-- **asari-ai-new-user-20-usd-free-credits**：Asari AI 新用户送 20 美元额度：500+ Tokens/秒调 DeepSeek V4.1 Flash（来源：https://asari.ai/）
-- **google-maps-demo-key-100-calls-daily**：谷歌地图 Demo Key：免绑卡，每天每 API 免费 100 次调用（来源：https://developers.google.com/maps/demo-key）
+- **fal-minimax-h3-max-free-5-daily-runs**：fal 上的 MiniMax H3 Max 视频生成：每天 5 次免费（免登录），登录再加 5 次（来源：https://fal.ai/minimax-h3-max）
+- **google-dialogflow-conversational-agents-free-trial-credits**：Google Dialogflow Conversational Agents 新用户试用额度：Flows 600 美元（来源：https://cloud.google.com/dialogflow/docs/）
+- **scaledown-cdm-50m-free-tokens**：ScaleDown 约束解码模型 API：新用户 5000 万免费 Tokens（来源：https://scaledown.ai）
+- **chatgpt-business-plugin-credits-5500**：ChatGPT Business 插件任务送超 6000 点额度（来源：https://chatgpt.com/）
 
 ## 模式未命中（数据未改动）
 
@@ -18,11 +13,12 @@
 
 ## 即将到期
 
-- **opengame-game-jam-1-elevenlabs-creator-free-month-meshy-pro-1-usd**：7 天后到期（2026-12-18）
-- **teleai-xing4-1-preview-1b-tokens-free**：4 天后到期（2026-12-15）
-- **doubao-work-luckin-1000-credits**：2 天后到期（2026-12-13）
-- **workbuddy-intl-deepseek-v41-flash-free-dec**：3 天后到期（2026-12-14）
-- **coze-daily-login-120-credits-dec2026**：4 天后到期（2026-12-15）
+- **opengame-game-jam-1-elevenlabs-creator-free-month-meshy-pro-1-usd**：6 天后到期（2026-12-18）
+- **teleai-xing4-1-preview-1b-tokens-free**：3 天后到期（2026-12-15）
+- **doubao-work-luckin-1000-credits**：1 天后到期（2026-12-13）
+- **workbuddy-intl-deepseek-v41-flash-free-dec**：2 天后到期（2026-12-14）
+- **coze-daily-login-120-credits-dec2026**：3 天后到期（2026-12-15）
+- **merry-shipmas-hackathon-100-usd-openai-credits**：7 天后到期（2026-12-19）
 
 ## 来源站读取说明
 
