@@ -14135,6 +14135,479 @@
         ],
         "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
       }
+    },
+    {
+      "slug": "google-cloud-agent-search-10k-free-queries-monthly",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-16",
+      "added": "2026-12-16",
+      "search": "Google Cloud Agent Search（原 Vertex AI Search）免费试用：每月 1 万次查询 + 10 GiB 索引 Google 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#1864ab",
+      "icon_char": "G",
+      "title": "Google Cloud Agent Search（原 Vertex AI Search）免费试用：每月 1 万次查询 ",
+      "vendor": "Google · 大模型 API",
+      "badges": [],
+      "quota": "每个账号每月 1 万次 Agent Search 查询免费（不含高级生成式答案）",
+      "intro": "Google Cloud Agent Search（原 Vertex AI…：每个账号每月 1 万次 Agent Search 查询免费（不含高级生成式答案），另有每月 10 GiB 数据索引存储免费；超出后按量计费，长期有效。懒猫 lanmao.ai 核实于 2026-12-16。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "海外"
+      ],
+      "gate_html": "<b>门槛：</b>Google 账号 / 需信用卡 / 需海外网络",
+      "detail_intro": "Google Cloud Agent Search（原 Vertex AI…：每个账号每月 1 万次 Agent Search 查询免费（不含高级生成式答案），另有每月 10 GiB 数据索引存储免费；超出后按量计费，长期有效。懒猫 lanmao.ai 核实于 2026-12-16。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>每个账号每月 1 万次 Agent Search 查询免费（不含高级生成式答案），另有每月 10 GiB 数据索引存储免费；超出后按量计费，长期有效（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "Google 账号 / 需信用卡 / 需海外网络",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "海外",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/google-cloud-agent-search-10k-free-queries-monthly/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://cloud.google.com/generative-ai-app-builder/pricing\" target=\"_blank\" rel=\"noopener\">cloud.google.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://cloud.google.com/generative-ai-app-builder/pricing",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/google-cloud-agent-search-10k-free-queries-monthly/",
+          "https://cloud.google.com/generative-ai-app-builder/pricing"
+        ],
+        "groups": [
+          [
+            "Google"
+          ],
+          [
+            "1 万次",
+            "1万次"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "gradium-free-20k-credits-monthly",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-16",
+      "added": "2026-12-16",
+      "search": "Gradium 语音 API 免费档（每月 2 万 credits，含语音合成 / 语音转写） Gradium 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#b45309",
+      "icon_char": "G",
+      "title": "Gradium 语音 API 免费档（每月 2 万 credits，含语音合成 / 语音转写）",
+      "vendor": "Gradium · 大模型 API",
+      "badges": [],
+      "quota": "Free 档 $0",
+      "intro": "Gradium 语音 API 免费档（每月 2 万 credits，含语音合成 / 语音转写）：Free 档 $0，每月 2 万 credits：语音合成约 2 万字符（约 0.4 小时音频），或语音转写约 2.8 小时，另含 Voice…懒猫 lanmao.ai 核实于 2026-12-16。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "海外"
+      ],
+      "gate_html": "<b>门槛：</b>邮箱注册 / 需海外网络",
+      "detail_intro": "Gradium 语音 API 免费档（每月 2 万 credits，含语音合成 / 语音转写）：Free 档 $0，每月 2 万 credits：语音合成约 2 万字符（约 0.4 小时音频），或语音转写约 2.8 小时，另含 Voice…懒猫 lanmao.ai 核实于 2026-12-16。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>Free 档 $0，每月 2 万 credits：语音合成约 2 万字符（约 0.4 小时音频），或语音转写约 2.8 小时，另含 Voice Design 与 3 个自定义声音；…（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "邮箱注册 / 需海外网络",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "海外",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/gradium-free-20k-credits-monthly/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://gradium.ai/pricing\" target=\"_blank\" rel=\"noopener\">gradium.ai</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://gradium.ai/pricing",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/gradium-free-20k-credits-monthly/",
+          "https://gradium.ai/pricing"
+        ],
+        "groups": [
+          [
+            "Gradium"
+          ],
+          [
+            "2 万 credits",
+            "2万credits"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "nanonets-starter-50-usd-free-credits",
+      "article_class": "card",
+      "cat": "云服务",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-16",
+      "added": "2026-12-16",
+      "search": "Nanonets 文档数据提取 Starter 档（送 50 美元 credits，免绑卡） Nanonets 云服务 免费 额度 懒猫 AI",
+      "icon_color": "#b45309",
+      "icon_char": "N",
+      "title": "Nanonets 文档数据提取 Starter 档（送 50 美元 credits，免绑卡）",
+      "vendor": "Nanonets · 云服务",
+      "badges": [],
+      "quota": "Starter 档免费：送 50 美元 credits",
+      "intro": "Nanonets 文档数据提取 Starter 档（送 50 美元 credits，免绑卡）：Starter 档免费：送 50 美元 credits，不需绑卡，含数据提取 AI、API 访问、邮件集成和云存储连接器，最多 3 个用户；用完后按…懒猫 lanmao.ai 核实于 2026-12-16。",
+      "pills": [
+        "云服务",
+        "真实免费",
+        "海外"
+      ],
+      "gate_html": "<b>门槛：</b>邮箱注册 / 需海外网络",
+      "detail_intro": "Nanonets 文档数据提取 Starter 档（送 50 美元 credits，免绑卡）：Starter 档免费：送 50 美元 credits，不需绑卡，含数据提取 AI、API 访问、邮件集成和云存储连接器，最多 3 个用户；用完后按…懒猫 lanmao.ai 核实于 2026-12-16。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>Starter 档免费：送 50 美元 credits，不需绑卡，含数据提取 AI、API 访问、邮件集成和云存储连接器，最多 3 个用户；用完后按 100 美元 / 月买 100…（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "邮箱注册 / 需海外网络",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "海外",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/nanonets-starter-50-usd-free-credits/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://nanonets.com/pricing\" target=\"_blank\" rel=\"noopener\">nanonets.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://nanonets.com/pricing",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/nanonets-starter-50-usd-free-credits/",
+          "https://nanonets.com/pricing"
+        ],
+        "groups": [
+          [
+            "Nanonets"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "veryfi-free-100-docs-monthly",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-16",
+      "added": "2026-12-16",
+      "search": "Veryfi 文档识别 API 免费档（每月 100 份文档） Veryfi 大模型 API 免费 额度 懒猫 AI",
+      "icon_color": "#0b7285",
+      "icon_char": "V",
+      "title": "Veryfi 文档识别 API 免费档（每月 100 份文档）",
+      "vendor": "Veryfi · 大模型 API",
+      "badges": [],
+      "quota": "Build and test 免费档永久 $0",
+      "intro": "Veryfi 文档识别 API 免费档（每月 100 份文档）：Build and test 免费档永久 $0，每月最多 100 份文档，可调用全部 100 多种文档类型的 API，附 SDK 与邮件支持；超出需升级 Starter 档。懒猫 lanmao.ai 核实于 2026-12-16。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "海外"
+      ],
+      "gate_html": "<b>门槛：</b>邮箱注册 / 需海外网络",
+      "detail_intro": "Veryfi 文档识别 API 免费档（每月 100 份文档）：Build and test 免费档永久 $0，每月最多 100 份文档，可调用全部 100 多种文档类型的 API，附 SDK 与邮件支持；超出需升级 Starter 档。懒猫 lanmao.ai 核实于 2026-12-16。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>Build and test 免费档永久 $0，每月最多 100 份文档，可调用全部 100 多种文档类型的 API，附 SDK 与邮件支持；超出需升级 Starter 档（来源：懒猫 AI，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "邮箱注册 / 需海外网络",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "海外",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://lanmao.ai/zh/o/veryfi-free-100-docs-monthly/\" target=\"_blank\" rel=\"noopener\">懒猫 AI详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://www.veryfi.com/pricing/\" target=\"_blank\" rel=\"noopener\">www.veryfi.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://www.veryfi.com/pricing/",
+      "check": {
+        "check_urls": [
+          "https://lanmao.ai/zh/o/veryfi-free-100-docs-monthly/",
+          "https://www.veryfi.com/pricing/"
+        ],
+        "groups": [
+          [
+            "Veryfi"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "nebius-builder-program-free-credits",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "",
+      "verified": "2026-12-16",
+      "added": "2026-12-16",
+      "search": "Nebius Builder 免费加入送额度：AI Cloud、Token Factory、Tavily 各 25 美元，Toloka 50 美元 Nebius 大模型 API 免费 额度 赛博鸡蛋",
+      "icon_color": "#5f3dc4",
+      "icon_char": "N",
+      "title": "Nebius Builder 免费加入送额度：AI Cloud、Token Factory、Tavily 各 25 美元",
+      "vendor": "Nebius · 大模型 API",
+      "badges": [],
+      "quota": "AI Cloud、Token Factory、Tavily 各 25 美元",
+      "intro": "Nebius AI Builder Program 免费加入，会员可领 AI Cloud、Token Factory、Tavily 各 25 美元额度，另有 Toloka 50 美元评估额度，AI Cloud 额度无需绑卡。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>API + 客户端 免绑卡 无需预充值",
+      "detail_intro": "Nebius AI Builder Program 免费加入，会员可领 AI Cloud、Token Factory、Tavily 各 25 美元额度，另有 Toloka 50 美元评估额度，AI Cloud 额度无需绑卡。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>AI Cloud、Token Factory、Tavily 各 25 美元，Toloka 50 美元 - 赛博鸡蛋 跳到正文 赛博鸡蛋 福利 每日福利 专题 使用指南 搜索福利或模型 / 0 投稿 汇总目录 免费 AI API 2026黑色星期五 学生优惠 个人 AI 助手 工具与模型 AI Agent 优惠 ChatGPT 优惠 Codex 优惠 Claude 优惠 DeepSeek 优惠 WorkBuddy 优惠 首页 / 免费试用额度 / Nebius / Nebius Builder 免费加入送额度：AI Cloud、Token Factory、Tavily 各 25 美元，Toloka 50 美元 Nebius 免费试用额度 免费 更新 2026-12-15 Nebius Builder 免费加入送额度：AI Cloud、Token Factory、Tavily 各 25 美元，Toloka 50 美元 Nebius AI Builder Program 免费加入，会员可领 AI Cloud、Token Factory、Tavily 各 25 美元额度，另有 Toloka 5（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "API + 客户端 免绑卡 无需预充值",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "全球",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "未公布",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/562-nebius-builder-program-free-credits\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://dev.nebius.com/builders\" target=\"_blank\" rel=\"noopener\">dev.nebius.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "到期未公布",
+      "go_url": "https://dev.nebius.com/builders",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/562-nebius-builder-program-free-credits",
+          "https://dev.nebius.com/builders"
+        ],
+        "groups": [
+          [
+            "Nebius"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
+    },
+    {
+      "slug": "huawei-codearts-daily-checkin-50-register-300-credits",
+      "article_class": "card",
+      "cat": "大模型 API",
+      "scope": "",
+      "expiry": "2026-12-31T23:59:59+08:00",
+      "verified": "2026-12-16",
+      "added": "2026-12-16",
+      "search": "华为云码道 CodeArts 免费版每日签到 50 积分，新用户注册送 300 积分至 12 月 31 日 华为云码道 大模型 API 免费 额度 赛博鸡蛋",
+      "icon_color": "#6d28d9",
+      "icon_char": "华",
+      "title": "华为云码道 CodeArts 免费版每日签到 50 积分，新用户注册送 300 积分至 12 月 31 日",
+      "vendor": "华为云码道 · 大模型 API",
+      "badges": [
+        {
+          "cls": "badge-amber",
+          "text": "2026-12-31 到期"
+        }
+      ],
+      "quota": "免费体验版每日签到 50 积分",
+      "intro": "华为云码道 CodeArts 新规则：免费体验版每日签到 50 积分，新用户注册送 300 积分，活动至 12 月 31 日。",
+      "pills": [
+        "大模型 API",
+        "真实免费",
+        "全球"
+      ],
+      "gate_html": "<b>门槛：</b>客户端 / Web",
+      "detail_intro": "华为云码道 CodeArts 新规则：免费体验版每日签到 50 积分，新用户注册送 300 积分，活动至 12 月 31 日。",
+      "detail_quota_html": "<span class=\"d-label\">免费额度</span>免费体验版每日签到 50 积分；新用户注册 300 积分（来源：赛博鸡蛋，未逐条官方核实）",
+      "fields": [
+        {
+          "dt": "领取条件",
+          "dd_html": "客户端 / Web",
+          "dd_class": null
+        },
+        {
+          "dt": "适用地区",
+          "dd_html": "华为云国内站",
+          "dd_class": null
+        },
+        {
+          "dt": "成本",
+          "dd_html": "¥0（免费额度内，来源站口径）",
+          "dd_class": null
+        },
+        {
+          "dt": "风险",
+          "dd_html": "本条由每日复查按来源站内容自动收录，未逐条官方核实；额度、条件与到期以官方页为准，领取前请再确认。到期后可能自动转付费，账户有余额的留意扣费。",
+          "dd_class": "risk"
+        },
+        {
+          "dt": "到期时间",
+          "dd_html": "2026-12-31（北京时间）",
+          "dd_class": "expiry"
+        },
+        {
+          "dt": "来源",
+          "dd_html": "<a href=\"https://jidan.si/free/565-huawei-codearts-daily-checkin-50-register-300-credits\" target=\"_blank\" rel=\"noopener\">赛博鸡蛋详情页</a>",
+          "dd_class": null
+        },
+        {
+          "dt": "官方入口",
+          "dd_html": "<a href=\"https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&amp;sourcead=dmzntgwlb1&amp;invitecode=INV-xGdQNd8qdXG7pMcvqGawQkZyw59mqyWYxhQk_WX0M4A7vN6o0p8e65XGiNECKYos9fP6dBoKHKNNTnPFqd4CL3gHjEEESqpEP4xJUNcGVrmXHSzBXcmqOVr_gXMmAfozgviiopY261sYE9c\" target=\"_blank\" rel=\"noopener\">devcloud.cn-north-4.huaweicloud.com</a>",
+          "dd_class": null
+        }
+      ],
+      "foot_exp_html": "⏳ 2026-12-31 截止",
+      "go_url": "https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&amp;sourcead=dmzntgwlb1&amp;invitecode=INV-xGdQNd8qdXG7pMcvqGawQkZyw59mqyWYxhQk_WX0M4A7vN6o0p8e65XGiNECKYos9fP6dBoKHKNNTnPFqd4CL3gHjEEESqpEP4xJUNcGVrmXHSzBXcmqOVr_gXMmAfozgviiopY261sYE9c",
+      "check": {
+        "check_urls": [
+          "https://jidan.si/free/565-huawei-codearts-daily-checkin-50-register-300-credits",
+          "https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&amp;sourcead=dmzntgwlb1&amp;invitecode=INV-xGdQNd8qdXG7pMcvqGawQkZyw59mqyWYxhQk_WX0M4A7vN6o0p8e65XGiNECKYos9fP6dBoKHKNNTnPFqd4CL3gHjEEESqpEP4xJUNcGVrmXHSzBXcmqOVr_gXMmAfozgviiopY261sYE9c"
+        ],
+        "groups": [
+          [
+            "华为云码道"
+          ],
+          [
+            "50 积分",
+            "50积分"
+          ]
+        ],
+        "note": "自动收录条目：以来源站详情页核对标题与额度关键串"
+      }
     }
   ],
   "version": 1
