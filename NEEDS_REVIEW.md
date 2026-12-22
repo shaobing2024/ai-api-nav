@@ -1,14 +1,20 @@
-# 待人工复核（2026-12-21 自动复查）
+# 待人工复核（2026-12-22 自动复查）
 
 ## 已自动下架（过期）
 
-- **qoder-research-program-20000-credits**：Qoder 应用科研支持计划：研究生与科研人员免费领 20000 积分（到期 2026-12-20）
+- **zcode-weekend-100m-glm-5-4-tokens-1218**：ZCode 周末送 1 亿 GLM-5.4 Token，今晚 21 点第一批领取（到期 2026-12-21）
 
 ## 已自动上架
 
-- **maxlayer-free-100-credits-new-users**：Maxlayer 新用户免费 100 美元额度：应用与数据库托管，不用绑卡（来源：https://maxlayer.cloud/campaign/try-max）
-- **jina-ai-new-api-key-10m-free-tokens**：Jina AI 新 API Key 送 1000 万免费 Tokens，Reader 搜索向量重排共用（来源：https://jina.ai/）
-- **julius-ai-free-daily-25-credits-welcome-75**：Julius AI 免费版每天送 25 Credits，新账号再送 75 Credits 做数据分析（来源：https://julius.ai/）
+- **aliyun-ai-gateway-free-trial-400-200**：阿里云 AI 网关新用户免费试用（400 元 Serverless 实例额度 + 200 元 AI Credits）（来源：https://free.aliyun.com/）
+- **aliyun-document-subtitle-translation-monthly-free**：阿里云文档翻译每月 1000 页 + 字幕翻译每月 15 分钟免费额度（来源：https://mt.console.aliyun.com/overview）
+- **tencent-edgeone-makers-500k-token-trial**：腾讯云 EdgeOne Makers 内置模型新用户试用额度（50 万 Token）（来源：https://cloud.tencent.com/document/product/1552/132759）
+- **lightning-ai-free-cpu-studio-25-credits**：Lightning AI 免费版：免绑卡跑 4 核 16GB CPU Studio，绑卡再领 25 Credits（来源：https://platform.lightning.ai/）
+- **claude-holiday-double-usage-free-reset**：Claude 节日用量最高翻倍至 1 月 3 日，付费用户另送一次免费额度重置（来源：https://claude.ai/）
+- **sim-ai-pro-14-day-free-trial**：sim.ai Pro 免费试用 14 天：绑卡开通，实测指纹匹配 Claude Opus 5.5（来源：https://www.sim.ai/pricing）
+- **openhands-cloud-100-usd-credits-apply**：OpenHands Cloud 申请送 100 美元额度：AI 编码 Agent 免费跑开发任务（来源：https://app.all-hands.dev）
+- **unite-100-free-credits-mcp-dec22**：Unite 免费送 100 Credits：免绑卡，在 Claude 里生成广告图并做投放前评分（来源：https://myunite.ai/signup）
+- **keenable-search-api-free-100k-requests-monthly**：Keenable 搜索 API 免费版：每月 10 万次请求免绑卡，Agent 直接接 MCP（来源：https://keenable.ai/）
 
 ## 模式未命中（数据未改动）
 
@@ -16,9 +22,9 @@
 
 ## 即将到期
 
-- **inception**：7 天后到期（2026-12-28）
-- **tencent-qclaw-openclaw-cloud-server-free-migration**：3 天后到期（2026-12-24）
-- **zcode-weekend-100m-glm-5-4-tokens-1218**：0 天后到期（2026-12-21）
+- **inception**：6 天后到期（2026-12-28）
+- **tencent-qclaw-openclaw-cloud-server-free-migration**：2 天后到期（2026-12-24）
+- **unite-100-free-credits-mcp-dec22**：0 天后到期（2026-12-22）
 
 ## 来源站读取说明
 
