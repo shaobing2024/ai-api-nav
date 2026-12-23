@@ -1,20 +1,16 @@
-# 待人工复核（2026-12-22 自动复查）
+# 待人工复核（2026-12-23 自动复查）
 
 ## 已自动下架（过期）
 
-- **zcode-weekend-100m-glm-5-4-tokens-1218**：ZCode 周末送 1 亿 GLM-5.4 Token，今晚 21 点第一批领取（到期 2026-12-21）
+- **unite-100-free-credits-mcp-dec22**：Unite 免费送 100 Credits：免绑卡，在 Claude 里生成广告图并做投放前评分（到期 2026-12-22）
 
 ## 已自动上架
 
-- **aliyun-ai-gateway-free-trial-400-200**：阿里云 AI 网关新用户免费试用（400 元 Serverless 实例额度 + 200 元 AI Credits）（来源：https://free.aliyun.com/）
-- **aliyun-document-subtitle-translation-monthly-free**：阿里云文档翻译每月 1000 页 + 字幕翻译每月 15 分钟免费额度（来源：https://mt.console.aliyun.com/overview）
-- **tencent-edgeone-makers-500k-token-trial**：腾讯云 EdgeOne Makers 内置模型新用户试用额度（50 万 Token）（来源：https://cloud.tencent.com/document/product/1552/132759）
-- **lightning-ai-free-cpu-studio-25-credits**：Lightning AI 免费版：免绑卡跑 4 核 16GB CPU Studio，绑卡再领 25 Credits（来源：https://platform.lightning.ai/）
-- **claude-holiday-double-usage-free-reset**：Claude 节日用量最高翻倍至 1 月 3 日，付费用户另送一次免费额度重置（来源：https://claude.ai/）
-- **sim-ai-pro-14-day-free-trial**：sim.ai Pro 免费试用 14 天：绑卡开通，实测指纹匹配 Claude Opus 5.5（来源：https://www.sim.ai/pricing）
-- **openhands-cloud-100-usd-credits-apply**：OpenHands Cloud 申请送 100 美元额度：AI 编码 Agent 免费跑开发任务（来源：https://app.all-hands.dev）
-- **unite-100-free-credits-mcp-dec22**：Unite 免费送 100 Credits：免绑卡，在 Claude 里生成广告图并做投放前评分（来源：https://myunite.ai/signup）
-- **keenable-search-api-free-100k-requests-monthly**：Keenable 搜索 API 免费版：每月 10 万次请求免绑卡，Agent 直接接 MCP（来源：https://keenable.ai/）
+- **lyceum-inference-20-usd-signup-grant**：Lyceum 推理云验证银行卡送 20 美元注册额度（DeepSeek / GLM / Kimi / Qwen）（来源：https://dashboard.lyceum.technology）
+- **neuralwatt-free-5-usd-trial-credit**：Neuralwatt 推理 API 添加支付方式送 5 美元试用额度（DeepSeek / GLM / Kimi / Q（来源：https://portal.neuralwatt.com）
+- **telnyx-inference-free-5-usd-credit**：Telnyx 推理 API 新账号 5 美元免费额度（DeepSeek / GLM / Kimi / MiniMax）（来源：https://telnyx.com/products/inference）
+- **tensorlake-free-sandbox-tier**：Tensorlake Free 档（AI Agent 代码沙箱，永久免费、免信用卡）（来源：https://www.tensorlake.ai/pricing）
+- **grok-bot-holiday-double-weekly-limits-jan4**：Grok Bot 节日周用量上限翻倍至 1 月 4 日，个人付费套餐自动生效（来源：https://grok.com/product/bot）
 
 ## 模式未命中（数据未改动）
 
@@ -22,9 +18,8 @@
 
 ## 即将到期
 
-- **inception**：6 天后到期（2026-12-28）
-- **tencent-qclaw-openclaw-cloud-server-free-migration**：2 天后到期（2026-12-24）
-- **unite-100-free-credits-mcp-dec22**：0 天后到期（2026-12-22）
+- **inception**：5 天后到期（2026-12-28）
+- **tencent-qclaw-openclaw-cloud-server-free-migration**：1 天后到期（2026-12-24）
 
 ## 来源站读取说明
 
